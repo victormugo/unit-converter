@@ -1,0 +1,714 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:2:1-226:12
+	package
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:4:5-40
+		INJECTED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:3:5-63
+	android:versionCode
+		INJECTED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:6:5-67
+MERGED from [com.google.android.gms:play-services-ads:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-ads\8.3.0\AndroidManifest.xml:20:5-66
+MERGED from [com.google.android.gms:play-services-analytics:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-analytics\8.3.0\AndroidManifest.xml:21:5-67
+MERGED from [com.google.android.gms:play-services-appinvite:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-appinvite\8.3.0\AndroidManifest.xml:19:5-67
+MERGED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:21:5-66
+MERGED from [com.google.android.gms:play-services-gcm:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-gcm\8.3.0\AndroidManifest.xml:22:5-67
+MERGED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:21:5-67
+MERGED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:21:5-66
+MERGED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:21:5-66
+MERGED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:21:5-67
+MERGED from [com.google.android.gms:play-services-wallet:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-wallet\8.3.0\AndroidManifest.xml:20:5-66
+MERGED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:21:5-66
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:6:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.gms:play-services-ads:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-ads\8.3.0\AndroidManifest.xml:21:5-78
+MERGED from [com.google.android.gms:play-services-analytics:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-analytics\8.3.0\AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:20:5-78
+MERGED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:20:5-78
+MERGED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:20:5-78
+MERGED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.gms:play-services-nearby:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-nearby\8.3.0\AndroidManifest.xml:19:5-79
+MERGED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:20:5-78
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:7:22-76
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:8:5-76
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:8:22-73
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:9:5-81
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:9:22-78
+uses-permission#android.permission.READ_PHONE_STATE
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:10:5-75
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:10:22-72
+supports-screens
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:12:5-18:37
+	android:largeScreens
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:16:9-36
+	android:smallScreens
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:14:9-36
+	android:normalScreens
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:15:9-37
+	android:xlargeScreens
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:17:9-37
+	android:resizeable
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:13:9-34
+	android:anyDensity
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:18:9-34
+application
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:20:5-218:16
+MERGED from [com.android.support:appcompat-v7:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\appcompat-v7\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services\8.3.0\AndroidManifest.xml:19:5-20
+MERGED from [com.google.android.gms:play-services-ads:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-ads\8.3.0\AndroidManifest.xml:24:5-32:19
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-analytics:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-analytics\8.3.0\AndroidManifest.xml:24:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-appindexing:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-appindexing\8.3.0\AndroidManifest.xml:19:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-appinvite:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-appinvite\8.3.0\AndroidManifest.xml:20:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-appstate:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-appstate\8.3.0\AndroidManifest.xml:19:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-auth:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-auth\8.3.0\AndroidManifest.xml:20:5-25:19
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-cast:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-cast\8.3.0\AndroidManifest.xml:19:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.android.support:mediarouter-v7:22.2.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\mediarouter-v7\22.2.0\AndroidManifest.xml:22:5-20
+MERGED from [com.android.support:appcompat-v7:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\appcompat-v7\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-drive:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-drive\8.3.0\AndroidManifest.xml:19:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-fitness:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-fitness\8.3.0\AndroidManifest.xml:19:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-location:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-location\8.3.0\AndroidManifest.xml:19:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:27:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-games:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-games\8.3.0\AndroidManifest.xml:19:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-drive:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-drive\8.3.0\AndroidManifest.xml:19:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-gcm:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-gcm\8.3.0\AndroidManifest.xml:24:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:26:5-46:19
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-identity:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-identity\8.3.0\AndroidManifest.xml:19:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-location:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-location\8.3.0\AndroidManifest.xml:19:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:27:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:27:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:26:5-46:19
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-nearby:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-nearby\8.3.0\AndroidManifest.xml:20:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-panorama:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-panorama\8.3.0\AndroidManifest.xml:19:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-plus:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-plus\8.3.0\AndroidManifest.xml:19:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-safetynet:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-safetynet\8.3.0\AndroidManifest.xml:19:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-vision:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-vision\8.3.0\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-identity:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-identity\8.3.0\AndroidManifest.xml:19:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:27:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-wearable:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-wearable\8.3.0\AndroidManifest.xml:19:5-20
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:22:5-20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:25:9-45
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:24:9-34
+	android:allowBackup
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:22:9-35
+	android:icon
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:23:9-47
+	android:theme
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:26:9-40
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:21:9-67
+meta-data#com.google.android.gms.version
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:28:9-29:71
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:29:16-69
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:28:20-65
+activity#com.victormugo.activities.Splash
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:30:9-38:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:33:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:32:13-45
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:31:13-60
+intent-filter#android.intent.action.MAIN+android.intent.category.LAUNCHER
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:34:13-37:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:35:17-69
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:35:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:36:17-77
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:36:27-74
+activity#com.victormugo.activities.Main
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:40:9-45:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:44:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:42:13-45
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:43:13-63
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:41:13-58
+activity#com.victormugo.activities.Area
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:47:9-53:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:52:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:49:13-45
+	android:windowSoftInputMode
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:50:13-54
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:51:13-63
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:48:13-58
+activity#com.victormugo.activities.Time
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:55:9-61:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:60:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:57:13-45
+	android:windowSoftInputMode
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:58:13-54
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:59:13-63
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:56:13-58
+activity#com.victormugo.activities.Longitude
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:63:9-69:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:68:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:65:13-45
+	android:windowSoftInputMode
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:66:13-54
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:67:13-63
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:64:13-63
+activity#com.victormugo.activities.Velocity
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:71:9-77:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:76:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:73:13-45
+	android:windowSoftInputMode
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:74:13-54
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:75:13-63
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:72:13-62
+activity#com.victormugo.activities.Energy
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:79:9-85:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:84:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:81:13-45
+	android:windowSoftInputMode
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:82:13-54
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:83:13-63
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:80:13-60
+activity#com.victormugo.activities.Temperature
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:87:3-93:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:92:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:89:13-45
+	android:windowSoftInputMode
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:90:13-54
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:91:13-63
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:88:13-65
+activity#com.victormugo.activities.Force
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:95:3-101:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:100:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:97:13-45
+	android:windowSoftInputMode
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:98:13-54
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:99:13-63
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:96:13-59
+activity#com.victormugo.activities.Bandwidth
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:103:3-109:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:108:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:105:13-45
+	android:windowSoftInputMode
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:106:13-54
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:107:13-63
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:104:13-63
+activity#com.victormugo.activities.Calculator
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:111:3-117:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:116:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:113:13-45
+	android:windowSoftInputMode
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:114:13-54
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:115:13-63
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:112:13-64
+activity#com.victormugo.activities.Angle
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:119:9-125:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:124:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:121:13-45
+	android:windowSoftInputMode
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:122:13-54
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:123:13-63
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:120:13-59
+activity#com.victormugo.activities.Frequency
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:127:9-133:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:132:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:129:13-45
+	android:windowSoftInputMode
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:130:13-54
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:131:13-63
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:128:13-63
+activity#com.victormugo.activities.Mass
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:135:9-141:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:140:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:137:13-45
+	android:windowSoftInputMode
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:138:13-54
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:139:13-63
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:136:13-58
+activity#com.victormugo.activities.Pressure
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:143:9-149:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:148:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:145:13-45
+	android:windowSoftInputMode
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:146:13-54
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:147:13-63
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:144:13-62
+activity#com.victormugo.activities.Volume
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:151:9-157:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:156:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:153:13-45
+	android:windowSoftInputMode
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:154:13-54
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:155:13-63
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:152:13-60
+activity#com.victormugo.activities.Weight
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:159:9-165:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:164:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:161:13-45
+	android:windowSoftInputMode
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:162:13-54
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:163:13-63
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:160:13-60
+activity#com.victormugo.menuOptions.Menu
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:167:9-173:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:172:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:169:13-45
+	android:windowSoftInputMode
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:170:13-54
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:171:13-63
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:168:13-59
+activity#com.victormugo.activities.Currency
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:175:9-181:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:180:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:177:13-45
+	android:windowSoftInputMode
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:178:13-54
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:179:13-63
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:176:13-62
+activity#com.victormugo.menuOptions.About
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:183:3-189:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:186:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:185:13-45
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:187:13-63
+	android:theme
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:188:13-56
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:184:13-60
+activity#com.victormugo.menuOptions.Comments
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:191:9-197:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:194:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:193:13-45
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:195:13-63
+	android:theme
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:196:13-56
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:192:13-63
+activity#com.victormugo.menuOptions.Instructions
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:199:9-205:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:202:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:201:13-45
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:203:13-63
+	android:theme
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:204:13-56
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:200:13-67
+activity#com.victormugo.menuOptions.ProVersion
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:207:9-213:20
+	android:screenOrientation
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:210:13-49
+	android:label
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:209:13-45
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:211:13-63
+	android:theme
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:212:13-56
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:208:13-65
+activity#com.google.android.gms.ads.AdActivity
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:215:9-217:124
+MERGED from [com.google.android.gms:play-services-ads:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-ads\8.3.0\AndroidManifest.xml:26:9-29:64
+	android:configChanges
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:217:13-122
+	android:theme
+		ADDED from [com.google.android.gms:play-services-ads:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-ads\8.3.0\AndroidManifest.xml:29:13-61
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:216:13-65
+meta-data#com.google.android.gms.analytics.globalConfigResource
+ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:223:5-225:50
+	android:resource
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:225:9-47
+	android:name
+		ADDED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml:224:9-77
+uses-sdk
+INJECTED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+MERGED from [com.android.support:appcompat-v7:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\appcompat-v7\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-ads:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-ads\8.3.0\AndroidManifest.xml:23:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-analytics:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-analytics\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-appindexing:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-appindexing\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-appinvite:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-appinvite\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-appstate:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-appstate\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-auth:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-auth\8.3.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-cast:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-cast\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.android.support:mediarouter-v7:22.2.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\mediarouter-v7\22.2.0\AndroidManifest.xml:20:5-43
+MERGED from [com.android.support:appcompat-v7:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\appcompat-v7\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-drive:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-drive\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-fitness:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-fitness\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-location:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-location\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:26:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-games:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-games\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-drive:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-drive\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-gcm:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-gcm\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-identity:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-identity\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-location:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-location\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:26:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:26:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-nearby:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-nearby\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-panorama:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-panorama\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-plus:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-plus\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-safetynet:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-safetynet\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-vision:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-vision\8.3.0\AndroidManifest.xml:4:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-wallet:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-wallet\8.3.0\AndroidManifest.xml:19:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-identity:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-identity\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:26:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+MERGED from [com.google.android.gms:play-services-wearable:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-wearable\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-base:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-base\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.google.android.gms:play-services-basement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-basement\8.3.0\AndroidManifest.xml:18:5-42
+MERGED from [com.android.support:support-v4:23.1.1] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.android.support\support-v4\23.1.1\AndroidManifest.xml:20:5-43
+	android:targetSdkVersion
+		INJECTED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml
+		INJECTED from C:\Users\victo_000\StudioProjects\ConversorUnidades\app\src\main\AndroidManifest.xml
+activity#com.google.android.gms.ads.purchase.InAppPurchaseActivity
+ADDED from [com.google.android.gms:play-services-ads:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-ads\8.3.0\AndroidManifest.xml:30:9-31:52
+	android:theme
+		ADDED from [com.google.android.gms:play-services-ads:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-ads\8.3.0\AndroidManifest.xml:31:13-50
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-ads\8.3.0\AndroidManifest.xml:30:19-91
+activity#com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+ADDED from [com.google.android.gms:play-services-auth:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-auth\8.3.0\AndroidManifest.xml:21:9-24:46
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-auth:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-auth\8.3.0\AndroidManifest.xml:23:19-52
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-auth\8.3.0\AndroidManifest.xml:24:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-auth:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-auth\8.3.0\AndroidManifest.xml:22:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-auth\8.3.0\AndroidManifest.xml:21:19-72
+uses-feature#0x00020000
+ADDED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:22:5-24:33
+MERGED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:22:5-24:33
+MERGED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:22:5-24:33
+MERGED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:22:5-24:33
+	android:glEsVersion
+		ADDED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:23:8-40
+	android:required
+		ADDED from [com.google.android.gms:play-services-maps:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-maps\8.3.0\AndroidManifest.xml:24:8-31
+uses-permission#com.google.android.c2dm.permission.RECEIVE
+ADDED from [com.google.android.gms:play-services-gcm:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-gcm\8.3.0\AndroidManifest.xml:21:5-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-gcm:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-gcm\8.3.0\AndroidManifest.xml:21:22-79
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:24:5-67
+MERGED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:24:5-67
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:24:22-65
+provider#com.google.android.gms.measurement.AppMeasurementContentProvider
+ADDED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:28:7-31:37
+MERGED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:28:7-31:37
+	android:authorities
+		ADDED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:29:11-76
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:31:11-35
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:30:11-90
+receiver#com.google.android.gms.measurement.AppMeasurementReceiver
+ADDED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:33:7-39:18
+MERGED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:33:7-39:18
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:35:11-33
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:34:11-83
+intent-filter#com.google.android.gms.measurement.UPLOAD
+ADDED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:36:9-38:25
+action#com.google.android.gms.measurement.UPLOAD
+ADDED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:37:11-77
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:37:19-75
+service#com.google.android.gms.measurement.AppMeasurementService
+ADDED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:41:7-44:37
+MERGED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:41:7-44:37
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:43:11-33
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:44:11-35
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-measurement\8.3.0\AndroidManifest.xml:42:11-82
+uses-permission#android.permission.GET_ACCOUNTS
+ADDED from [com.google.android.gms:play-services-wallet:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-wallet\8.3.0\AndroidManifest.xml:21:5-70
+	android:name
+		ADDED from [com.google.android.gms:play-services-wallet:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-wallet\8.3.0\AndroidManifest.xml:21:22-68
+uses-permission#android.permission.USE_CREDENTIALS
+ADDED from [com.google.android.gms:play-services-wallet:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-wallet\8.3.0\AndroidManifest.xml:22:5-73
+	android:name
+		ADDED from [com.google.android.gms:play-services-wallet:8.3.0] C:\Users\victo_000\StudioProjects\ConversorUnidades\app\build\intermediates\exploded-aar\com.google.android.gms\play-services-wallet\8.3.0\AndroidManifest.xml:22:22-71

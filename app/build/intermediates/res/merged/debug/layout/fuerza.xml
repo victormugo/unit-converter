@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".FuerzaView" >
+
+    <RelativeLayout
+        android:id="@+id/forceLayoutSup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="5.0dip">
+
+        <!-- 2 columns -->
+        <RelativeLayout
+            android:id="@+id/forceInfoTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/backgroundTitle">
+
+            <ImageButton
+                android:id="@+id/forceBack"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:background="@android:color/transparent"
+                android:layout_alignParentLeft="true"
+                android:layout_alignTop="@+id/tituloFuerza"
+                android:layout_alignBottom="@+id/tituloFuerza"
+                android:onClick="back"
+                android:src="@drawable/back" />
+
+            <TextView
+                android:id="@+id/tituloFuerza"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/backgroundTitle"
+                android:gravity="left|center_vertical|center_horizontal"
+                android:padding="20dp"
+                android:text="@string/tituloFuerza"
+                android:textColor="@color/white"
+                android:textAppearance="?android:attr/textAppearanceLarge"
+                android:layout_toLeftOf="@+id/forceMenu"
+                android:layout_toRightOf="@+id/forceBack"/>
+
+            <ImageButton
+                android:id="@+id/forceMenu"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:background="@android:color/transparent"
+                android:layout_alignParentRight="true"
+                android:layout_alignTop="@id/tituloFuerza"
+                android:layout_alignBottom="@id/tituloFuerza"
+                android:onClick="menu"
+                android:src="@drawable/menu" />
+        </RelativeLayout>
+
+        <!-- 2 columns -->
+        <RelativeLayout
+            android:id="@+id/forceDatos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/backgroundSubTitle"
+            android:padding="5dp"
+            android:layout_below="@id/forceInfoTitle">
+
+            <EditText
+                android:id="@+id/editForce"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:hint="@string/valor"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:textColorHint="@color/black"
+                android:inputType="phone"
+                android:maxLength="9"
+                android:digits="1234567890.-"
+                android:background="@android:color/transparent"
+                android:textColor="@color/words"
+                android:padding="20dp"
+                android:numeric="decimal"
+                android:layout_marginRight="10dp" />
+
+            <Spinner
+                android:id="@+id/spinnerForce"
+                android:layout_width="290dp"
+                android:layout_height="wrap_content"
+                android:drawSelectorOnTop="true"
+                android:layout_marginTop="5dp"
+                android:layout_alignTop="@+id/editForce"
+                android:layout_toRightOf="@+id/editForce"
+                android:layout_alignBottom="@+id/editForce" />
+
+            <ImageButton
+                android:id="@+id/forceCheck"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:background="@android:color/transparent"
+                android:layout_alignTop="@+id/editForce"
+                android:layout_toRightOf="@+id/spinnerForce"
+                android:layout_alignBottom="@+id/editForce"
+                android:onClick="update"
+                android:src="@drawable/check" />
+        </RelativeLayout>
+
+    </RelativeLayout>
+    
+    <!-- 2 columns -->
+    <ScrollView
+        android:id="@+id/scrollForce"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/forceLayoutSup"
+        android:layout_above="@+id/mainAdwords" >
+
+        <RelativeLayout
+            android:id="@+id/forceTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" >
+
+            <!-- 1 column nanonewton -->
+            <TextView
+                android:id="@+id/nanonewton"
+                android:layout_width="105dp"
+                android:layout_height="match_parent"
+                android:text="@string/fuerza1"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/forceNanonewtonResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:layout_marginRight="10dp"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_alignBottom="@+id/nanonewton"
+                android:layout_toRightOf="@+id/nanonewton" />
+
+            <!-- 1 column micronewton -->
+            <TextView
+                android:id="@+id/micronewton"
+                android:layout_width="105dp"
+                android:layout_height="match_parent"
+                android:text="@string/fuerza2"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp"
+                android:layout_below="@id/nanonewton" />
+
+            <TextView
+                android:id="@+id/forceMicronewtonResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_below="@+id/forceNanonewtonResult"
+                android:layout_toRightOf="@+id/micronewton"
+                android:layout_alignRight="@+id/forceNanonewtonResult" />
+
+            <!-- 1 column milinewton -->
+            <TextView
+                android:id="@+id/milinewton"
+                android:layout_width="105dp"
+                android:layout_height="match_parent"
+                android:text="@string/fuerza3"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp"
+                android:layout_below="@id/micronewton" />
+
+            <TextView
+                android:id="@+id/forceMilinewtonResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_below="@+id/forceMicronewtonResult"
+                android:layout_toRightOf="@+id/milinewton"
+                android:layout_alignRight="@+id/forceMicronewtonResult" />
+
+            <!-- 1 column newton -->
+            <TextView
+                android:id="@+id/newton"
+                android:layout_width="105dp"
+                android:layout_height="match_parent"
+                android:text="@string/fuerza4"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp"
+                android:layout_below="@id/milinewton" />
+
+            <TextView
+                android:id="@+id/forceNewtonResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_below="@+id/forceMilinewtonResult"
+                android:layout_toRightOf="@+id/newton"
+                android:layout_alignRight="@+id/forceMilinewtonResult" />
+
+            <!-- 1 column kilonewton -->
+            <TextView
+                android:id="@+id/kilonewton"
+                android:layout_width="105dp"
+                android:layout_height="match_parent"
+                android:text="@string/fuerza5"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp"
+                android:layout_below="@id/newton" />
+
+            <TextView
+                android:id="@+id/forceKilonewtonResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_below="@+id/forceNewtonResult"
+                android:layout_toRightOf="@+id/kilonewton"
+                android:layout_alignRight="@+id/forceNewtonResult" />
+
+            <!-- 1 column meganewton -->
+            <TextView
+                android:id="@+id/meganewton"
+                android:layout_width="105dp"
+                android:layout_height="match_parent"
+                android:text="@string/fuerza6"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp"
+                android:layout_below="@id/kilonewton" />
+
+            <TextView
+                android:id="@+id/forceMegaNewtonResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_below="@+id/forceKilonewtonResult"
+                android:layout_toRightOf="@+id/meganewton"
+                android:layout_alignRight="@+id/forceKilonewtonResult" />
+
+        </RelativeLayout>
+    </ScrollView>
+
+    <RelativeLayout
+        android:id="@+id/mainAdwords"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:gravity="center"
+        android:paddingBottom="1.0dip"
+        android:paddingTop="0.2dip">
+
+        <com.google.android.gms.ads.AdView
+            android:id="@+id/adView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            ads:adSize="BANNER"
+            ads:adUnitId="@string/admobValue" />
+    </RelativeLayout>
+</RelativeLayout><!-- From: file:/C:/Users/victo_000/StudioProjects/ConversorUnidades/app/src/main/res/layout/fuerza.xml -->

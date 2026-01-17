@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+	<string-array name="area_elegir">
+		<item >a (Areas)</item>
+		<item >ac (Acres)</item>
+		<item >cm<sup>2</sup> (Centímetros)</item>
+		<item >ft<sup>2</sup> (Pies)</item>
+		<item >in<sup>2</sup> (Pulgadas)</item>
+		<item >km<sup>2</sup> (Kilometros)</item>
+		<item >m<sup>2</sup> (Metros)</item>
+		<item >mm<sup>2</sup> (Milimetros)</item>
+		<item >yd<sup>2</sup> (Yardas)</item>
+    </string-array>
+    
+</resources>

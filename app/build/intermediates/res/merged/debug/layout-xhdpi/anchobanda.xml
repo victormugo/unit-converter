@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="#fff"
+    android:orientation="vertical"
+    tools:context=".AnchoBandaView" >
+
+    <com.google.android.gms.ads.AdView 
+        android:id="@+id/adView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        ads:adUnitId="ca-app-pub-5354050361031553/9560518629"
+        ads:adSize="BANNER"/>
+    
+    <!-- 2 columns -->
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:background="@android:drawable/bottom_bar"
+        android:orientation="horizontal"
+        android:paddingBottom="5.0dip"
+        android:paddingLeft="4.0dip"
+        android:paddingRight="4.0dip"
+        android:paddingTop="1.0dip" >
+
+        <EditText
+            android:id="@+id/edit_energia"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_weight="0.05"
+            android:hint="Valor..."
+            android:inputType="number"
+            android:textAppearance="?android:attr/textAppearanceLarge" />
+
+        <Spinner
+            android:id="@+id/spinner"
+            android:layout_width="120dp"
+            android:layout_height="50dp"
+            android:layout_weight="0.04"
+            android:drawSelectorOnTop="true"
+            android:textAppearance="?android:attr/textAppearanceLarge" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="292dp"
+        android:layout_weight="0.94" >
+
+        <TableLayout
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:stretchColumns="2" >
+
+            <!-- 1 column Kwh -->
+
+            <LinearLayout>
+
+                <TextView
+                    android:id="@+id/kwh"
+                    android:layout_width="fill_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="#c0c0c0"
+                    android:hint="kwh:"
+                    android:maxLines="1"
+                    android:padding="12dip"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColorHint="#000" />
+
+                <TextView
+                    android:id="@+id/resultado_kwh"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="#c0c0c0"
+                    android:maxLines="1"
+                    android:padding="12dip"
+                    android:textAppearance="?android:attr/textAppearanceLarge" />
+            </LinearLayout>
+
+            <!-- 1 column MJ -->
+
+            <LinearLayout>
+
+                <TextView
+                    android:id="@+id/mj"
+                    android:layout_width="fill_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="#dcdcdc"
+                    android:hint="MJ:"
+                    android:maxLines="1"
+                    android:padding="12dip"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColorHint="#000" />
+
+                <TextView
+                    android:id="@+id/resultado_mj"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="#dcdcdc"
+                    android:maxLines="1"
+                    android:padding="12dip"
+                    android:textAppearance="?android:attr/textAppearanceLarge" />
+            </LinearLayout>
+
+            <!-- 1 column KJ -->
+
+            <LinearLayout>
+
+                <TextView
+                    android:id="@+id/kj"
+                    android:layout_width="fill_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="#c0c0c0"
+                    android:hint="KJ:"
+                    android:maxLines="1"
+                    android:padding="12dip"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColorHint="#000" />
+
+                <TextView
+                    android:id="@+id/resultado_kj"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="#c0c0c0"
+                    android:maxLines="1"
+                    android:padding="12dip"
+                    android:textAppearance="?android:attr/textAppearanceLarge" />
+            </LinearLayout>
+
+            <!-- 1 column J -->
+
+            <LinearLayout>
+
+                <TextView
+                    android:id="@+id/j"
+                    android:layout_width="fill_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="#dcdcdc"
+                    android:hint="J:"
+                    android:maxLines="1"
+                    android:padding="12dip"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColorHint="#000" />
+
+                <TextView
+                    android:id="@+id/resultado_j"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="#dcdcdc"
+                    android:maxLines="1"
+                    android:padding="12dip"
+                    android:textAppearance="?android:attr/textAppearanceLarge" />
+            </LinearLayout>
+        </TableLayout>
+    </ScrollView>
+</LinearLayout><!-- From: file:/C:/Users/victo_000/StudioProjects/ConversorUnidades/app/src/main/res/layout-xhdpi/anchobanda.xml -->

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+    <color name="backgroundButtons"     type="color">#1F3A93</color>
+    <color name="backgroundTitle"       type="color">#1F3A93</color>
+    <color name="backgroundSubTitle"    type="color">#59ABE3</color>
+    <color name="white"				    type="color">#fff</color>
+    <color name="black"				    type="color">#000</color>
+    <color name="words"				    type="color">#CA6924</color>
+    <color name="sectionsWords"         type="color">#CA6924</color>
+</resources>

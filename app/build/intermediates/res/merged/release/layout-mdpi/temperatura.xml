@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".TemperaturaView" >
+
+	<RelativeLayout
+		android:id="@+id/tempLayoutSup"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:paddingBottom="5.0dip">
+
+		<!-- 2 columns -->
+		<RelativeLayout
+			android:id="@+id/tempInfoTitle"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:background="@color/backgroundTitle">
+
+			<ImageButton
+				android:id="@+id/tempBack"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="10dp"
+				android:background="@android:color/transparent"
+				android:layout_alignParentLeft="true"
+				android:layout_alignTop="@+id/tituloTemperatura"
+				android:layout_alignBottom="@+id/tituloTemperatura"
+				android:onClick="back"
+				android:src="@drawable/back" />
+
+			<TextView
+				android:id="@+id/tituloTemperatura"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:background="@color/backgroundTitle"
+				android:gravity="left|center_vertical|center_horizontal"
+				android:padding="20dp"
+				android:text="@string/tituloTemperatura"
+				android:textColor="@color/white"
+				android:textAppearance="?android:attr/textAppearanceLarge"
+				android:layout_toLeftOf="@+id/tempMenu"
+				android:layout_toRightOf="@+id/tempBack"/>
+
+			<ImageButton
+				android:id="@+id/tempMenu"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="10dp"
+				android:background="@android:color/transparent"
+				android:layout_alignParentRight="true"
+				android:layout_alignTop="@id/tituloTemperatura"
+				android:layout_alignBottom="@id/tituloTemperatura"
+				android:onClick="menu"
+				android:src="@drawable/menu" />
+
+		</RelativeLayout>
+
+		<!-- 2 columns -->
+		<RelativeLayout
+			android:id="@+id/tempDatos"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:background="@color/backgroundSubTitle"
+			android:padding="5dp"
+			android:layout_below="@id/tempInfoTitle">
+
+			<EditText
+				android:id="@+id/editTemp"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:hint="@string/valor"
+				android:ellipsize="end"
+				android:maxLines="1"
+				android:singleLine="true"
+				android:textColorHint="@color/black"
+				android:inputType="phone"
+				android:maxLength="9"
+				android:digits="1234567890.-"
+				android:background="@android:color/transparent"
+				android:textColor="@color/words"
+				android:padding="20dp"
+				android:numeric="decimal"
+				android:layout_marginRight="10dp" />
+
+			<Spinner
+				android:id="@+id/spinnerTemp"
+				android:layout_width="290dp"
+				android:layout_height="wrap_content"
+				android:drawSelectorOnTop="true"
+				android:layout_marginTop="5dp"
+				android:layout_alignTop="@+id/editTemp"
+				android:layout_toRightOf="@+id/editTemp"
+				android:layout_alignBottom="@+id/editTemp" />
+
+			<ImageButton
+				android:id="@+id/tempCheck"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:padding="10dp"
+				android:background="@android:color/transparent"
+				android:layout_alignTop="@+id/editTemp"
+				android:layout_toRightOf="@+id/spinnerTemp"
+				android:layout_alignBottom="@+id/editTemp"
+				android:onClick="update"
+				android:src="@drawable/check" />
+		</RelativeLayout>
+
+    </RelativeLayout>
+    
+	<ScrollView
+		android:id="@+id/scrollTemp"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_below="@id/tempLayoutSup"
+		android:layout_above="@+id/mainAdwords" >
+	    
+	    <RelativeLayout
+			android:id="@+id/tempTime"
+	        android:layout_width="match_parent"
+	        android:layout_height="wrap_content">
+
+			<!-- 1 column Centigrado -->
+			<TextView
+				android:id="@+id/centigrado"
+				android:layout_width="98dp"
+				android:layout_height="match_parent"
+				android:text="@string/temperatura1"
+				android:padding="12dp"
+				android:gravity="right"
+				android:textColor="@color/sectionsWords"
+				android:textSize="13sp" />
+
+			<TextView
+				android:id="@+id/tempCentigradoResult"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:layout_marginRight="10dp"
+				android:textSize="13sp"
+				android:background="@drawable/textlines"
+				android:layout_alignBottom="@+id/centigrado"
+				android:layout_toRightOf="@+id/centigrado" />
+
+			<!-- 1 column Kelvin -->
+			<TextView
+				android:id="@+id/kelvin"
+				android:layout_width="98dp"
+				android:layout_height="match_parent"
+				android:text="@string/temperatura2"
+				android:padding="12dp"
+				android:gravity="right"
+				android:textColor="@color/sectionsWords"
+				android:layout_below="@id/centigrado"
+				android:textSize="13sp" />
+
+			<TextView
+				android:id="@+id/tempKelvinResult"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:textSize="13sp"
+				android:background="@drawable/textlines"
+				android:layout_below="@+id/tempCentigradoResult"
+				android:layout_toRightOf="@+id/centigrado"
+				android:layout_alignRight="@+id/tempCentigradoResult" />
+
+			<!-- 1 column Fahrenheit -->
+			<TextView
+				android:id="@+id/fahrenheit"
+				android:layout_width="98dp"
+				android:layout_height="match_parent"
+				android:text="@string/temperatura3"
+				android:padding="12dp"
+				android:gravity="right"
+				android:textColor="@color/sectionsWords"
+				android:layout_below="@id/kelvin"
+				android:textSize="13sp" />
+
+			<TextView
+				android:id="@+id/tempFahrenheitResult"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:textSize="13sp"
+				android:background="@drawable/textlines"
+				android:layout_below="@+id/tempKelvinResult"
+				android:layout_alignRight="@+id/tempKelvinResult"
+				android:layout_toRightOf="@+id/kelvin" />
+
+			<!-- 1 column Rankine -->
+			<TextView
+				android:id="@+id/rankine"
+				android:layout_width="98dp"
+				android:layout_height="match_parent"
+				android:text="@string/temperatura4"
+				android:padding="12dp"
+				android:gravity="right"
+				android:textColor="@color/sectionsWords"
+				android:layout_below="@id/fahrenheit"
+				android:textSize="13sp" />
+
+			<TextView
+				android:id="@+id/tempRankineResult"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:textSize="13sp"
+				android:background="@drawable/textlines"
+				android:layout_below="@+id/tempFahrenheitResult"
+				android:layout_alignRight="@+id/tempFahrenheitResult"
+				android:layout_toRightOf="@+id/rankine" />
+
+			<!-- 1 column Reaumur -->
+			<TextView
+				android:id="@+id/reaumur"
+				android:layout_width="98dp"
+				android:layout_height="match_parent"
+				android:text="@string/temperatura5"
+				android:padding="12dp"
+				android:gravity="right"
+				android:textColor="@color/sectionsWords"
+				android:layout_below="@id/rankine"
+				android:textSize="13sp" />
+
+			<TextView
+				android:id="@+id/tempReaumurResult"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:textSize="13sp"
+				android:background="@drawable/textlines"
+				android:layout_below="@+id/tempRankineResult"
+				android:layout_alignRight="@+id/tempRankineResult"
+				android:layout_toRightOf="@+id/reaumur" />
+
+			<!-- 1 column Romer -->
+			<TextView
+				android:id="@+id/romer"
+				android:layout_width="98dp"
+				android:layout_height="match_parent"
+				android:text="@string/temperatura6"
+				android:padding="12dp"
+				android:gravity="right"
+				android:textColor="@color/sectionsWords"
+				android:layout_below="@id/reaumur"
+				android:textSize="13sp" />
+
+			<TextView
+				android:id="@+id/tempRomerResult"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:textSize="13sp"
+				android:background="@drawable/textlines"
+				android:layout_below="@+id/tempReaumurResult"
+				android:layout_alignRight="@+id/tempReaumurResult"
+				android:layout_toRightOf="@+id/romer" />
+
+			<!-- 1 column Newton -->
+			<TextView
+				android:id="@+id/newton"
+				android:layout_width="98dp"
+				android:layout_height="match_parent"
+				android:text="@string/temperatura7"
+				android:padding="12dp"
+				android:gravity="right"
+				android:textColor="@color/sectionsWords"
+				android:layout_below="@id/romer"
+				android:textSize="13sp" />
+
+			<TextView
+				android:id="@+id/tempNewtonResult"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:textSize="13sp"
+				android:background="@drawable/textlines"
+				android:layout_below="@+id/tempRomerResult"
+				android:layout_alignRight="@+id/tempRomerResult"
+				android:layout_toRightOf="@+id/newton" />
+
+			<!-- 1 column Deslile -->
+			<TextView
+				android:id="@+id/delisle"
+				android:layout_width="98dp"
+				android:layout_height="match_parent"
+				android:text="@string/temperatura8"
+				android:padding="12dp"
+				android:gravity="right"
+				android:textColor="@color/sectionsWords"
+				android:layout_below="@id/newton"
+				android:textSize="13sp" />
+
+			<TextView
+				android:id="@+id/tempDelisleResult"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:textSize="13sp"
+				android:background="@drawable/textlines"
+				android:layout_below="@+id/tempNewtonResult"
+				android:layout_alignRight="@+id/tempNewtonResult"
+				android:layout_toRightOf="@+id/delisle" />
+  		</RelativeLayout>
+  	</ScrollView>
+
+	<RelativeLayout
+		android:id="@+id/mainAdwords"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_alignParentBottom="true"
+		android:layout_alignParentLeft="true"
+		android:gravity="center"
+		android:paddingBottom="1.0dip"
+		android:paddingTop="0.2dip">
+
+		<com.google.android.gms.ads.AdView
+			android:id="@+id/adView"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			ads:adSize="BANNER"
+			ads:adUnitId="@string/admobValue" />
+	</RelativeLayout>
+</RelativeLayout><!-- From: file:/C:/Users/victo_000/StudioProjects/ConversorUnidades/app/src/main/res/layout-mdpi/temperatura.xml -->

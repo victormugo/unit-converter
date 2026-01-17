@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".TiempoView" >
+
+    <RelativeLayout
+        android:id="@+id/timeLayoutSup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+		android:paddingBottom="5.0dip">
+
+		<!-- 2 columns -->
+		<RelativeLayout
+			android:id="@+id/timeInfoTitle"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:background="@color/backgroundTitle">
+
+			<ImageButton
+				android:id="@+id/timeBack"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="10dp"
+				android:background="@android:color/transparent"
+				android:layout_alignParentLeft="true"
+				android:layout_alignTop="@+id/tituloTiempo"
+				android:layout_alignBottom="@+id/tituloTiempo"
+				android:onClick="back"
+				android:src="@drawable/back" />
+
+			<TextView
+				android:id="@+id/tituloTiempo"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:background="@color/backgroundTitle"
+				android:gravity="left|center_vertical|center_horizontal"
+				android:padding="20dp"
+				android:text="@string/tituloTiempo"
+				android:textColor="@color/white"
+				android:textAppearance="?android:attr/textAppearanceLarge"
+				android:layout_toLeftOf="@+id/timeMenu"
+				android:layout_toRightOf="@+id/timeBack"/>
+
+			<ImageButton
+				android:id="@+id/timeMenu"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="10dp"
+				android:background="@android:color/transparent"
+				android:layout_alignParentRight="true"
+				android:layout_alignTop="@id/tituloTiempo"
+				android:layout_alignBottom="@id/tituloTiempo"
+				android:onClick="menu"
+				android:src="@drawable/menu" />
+		</RelativeLayout>
+
+		<!-- 2 columns -->
+		<RelativeLayout
+			android:id="@+id/tiempoDatos"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:background="@color/backgroundSubTitle"
+			android:padding="5dp"
+			android:layout_below="@id/timeInfoTitle">
+
+			<EditText
+				android:id="@+id/editTime"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:hint="@string/valor"
+				android:ellipsize="end"
+				android:maxLines="1"
+				android:singleLine="true"
+				android:textColorHint="@color/black"
+				android:inputType="phone"
+				android:maxLength="9"
+				android:digits="1234567890.-"
+				android:background="@android:color/transparent"
+				android:textColor="@color/words"
+				android:padding="20dp"
+				android:numeric="decimal"
+				android:layout_marginRight="10dp"/>
+
+			<Spinner
+				android:id="@+id/spinnerTime"
+				android:layout_width="215dp"
+				android:layout_height="wrap_content"
+				android:drawSelectorOnTop="true"
+				android:layout_alignTop="@+id/editTime"
+				android:layout_toRightOf="@+id/editTime"
+				android:layout_alignBottom="@+id/editTime" />
+
+			<ImageButton
+				android:id="@+id/timeCheck"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:padding="10dp"
+				android:background="@android:color/transparent"
+				android:layout_alignTop="@+id/editTime"
+				android:layout_toRightOf="@+id/spinnerTime"
+				android:layout_alignBottom="@+id/editTime"
+				android:onClick="update"
+				android:src="@drawable/check" />
+		</RelativeLayout>
+
+    </RelativeLayout>
+
+	<ScrollView
+		android:id="@+id/scrollTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+		android:layout_below="@id/timeLayoutSup"
+		android:layout_above="@+id/mainAdwords">
+
+	    <RelativeLayout
+			android:id="@+id/tableTime"
+	        android:layout_width="match_parent"
+			android:layout_height="wrap_content" >
+
+		    <!-- 1 column Año -->
+			<TextView
+				android:id="@+id/year"
+				android:layout_width="98dp"
+				android:layout_height="wrap_content"
+				android:text="@string/tiempo1"
+				android:padding="12dp"
+				android:gravity="right"
+				android:textColor="@color/sectionsWords"
+				android:textSize="13sp" />
+
+			<TextView
+				android:id="@+id/timeYearResult"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:layout_marginRight="10dp"
+				android:textSize="13sp"
+				android:background="@drawable/textlines"
+				android:layout_toRightOf="@+id/year"
+				android:layout_alignBottom="@+id/year" />
+
+			<!-- 1 column Mes -->
+			<TextView
+				android:id="@+id/month"
+				android:layout_width="98dp"
+				android:layout_height="wrap_content"
+				android:text="@string/tiempo2"
+				android:padding="12dp"
+				android:gravity="right"
+				android:textColor="@color/sectionsWords"
+				android:textSize="13sp"
+				android:layout_below="@+id/year" />
+
+			<TextView
+				android:id="@+id/timeMonthResult"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:background="@drawable/textlines"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:layout_marginRight="10dp"
+				android:textSize="13sp"
+				android:layout_below="@+id/year"
+				android:layout_alignParentRight="true"
+				android:layout_toRightOf="@+id/year" />
+
+			<!-- 1 column Semana -->
+			<TextView
+				android:id="@+id/week"
+				android:layout_width="98dp"
+				android:layout_height="wrap_content"
+				android:text="@string/tiempo3"
+				android:padding="12dp"
+				android:textColor="@color/sectionsWords"
+				android:textSize="13sp"
+				android:gravity="right"
+				android:layout_below="@id/month"/>
+
+			<TextView
+				android:id="@+id/timeWeekResult"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:background="@drawable/textlines"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:layout_marginRight="10dp"
+				android:textSize="13sp"
+				android:layout_alignTop="@+id/week"
+				android:layout_toRightOf="@+id/week" />
+
+			<!-- 1 column Día -->
+			<TextView
+				android:id="@+id/day"
+				android:layout_width="98dp"
+				android:layout_height="wrap_content"
+				android:text="@string/tiempo4"
+				android:padding="12dp"
+				android:textColor="@color/sectionsWords"
+				android:textSize="13sp"
+				android:gravity="right"
+				android:layout_below="@id/week"/>
+
+			<TextView
+				android:id="@+id/timeDayResult"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:background="@drawable/textlines"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:layout_marginRight="10dp"
+				android:textSize="13sp"
+				android:layout_below="@+id/week"
+				android:layout_toRightOf="@+id/week" />
+
+			<!-- 1 column Hora -->
+			<TextView
+				android:id="@+id/hour"
+				android:layout_width="98dp"
+				android:layout_height="wrap_content"
+				android:text="@string/tiempo5"
+				android:padding="12dp"
+				android:textColor="@color/sectionsWords"
+				android:textSize="13sp"
+				android:gravity="right"
+				android:layout_below="@id/day"/>
+
+			<TextView
+				android:id="@+id/timeHourResult"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:background="@drawable/textlines"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:layout_marginRight="10dp"
+				android:textSize="13sp"
+				android:layout_below="@+id/day"
+				android:layout_toRightOf="@+id/hour" />
+
+			<!-- 1 column Minuto -->
+			<TextView
+				android:id="@+id/minute"
+				android:layout_width="98dp"
+				android:layout_height="wrap_content"
+				android:text="@string/tiempo6"
+				android:padding="12dp"
+				android:textColor="@color/sectionsWords"
+				android:textSize="13sp"
+				android:gravity="right"
+				android:layout_below="@id/hour"/>
+
+			<TextView
+				android:id="@+id/timeMinuteResult"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:background="@drawable/textlines"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:layout_marginRight="10dp"
+				android:textSize="13sp"
+				android:layout_below="@+id/timeHourResult"
+				android:layout_alignParentRight="true"
+				android:layout_toRightOf="@+id/hour" />
+
+			<!-- 1 column Segundo -->
+			<TextView
+				android:id="@+id/second"
+				android:layout_width="98dp"
+				android:layout_height="wrap_content"
+				android:text="@string/tiempo7"
+				android:padding="12dp"
+				android:textColor="@color/sectionsWords"
+				android:textSize="13sp"
+				android:gravity="right"
+				android:layout_below="@id/minute"/>
+
+			<TextView
+				android:id="@+id/timeSecondResult"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:background="@drawable/textlines"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:layout_marginRight="10dp"
+				android:textSize="13sp"
+				android:layout_below="@+id/minute"
+				android:layout_toRightOf="@+id/minute" />
+
+			<!-- 1 column Milisegundo -->
+			<TextView
+				android:id="@+id/miliecond"
+				android:layout_width="98dp"
+				android:layout_height="wrap_content"
+				android:text="@string/tiempo8"
+				android:padding="12dp"
+				android:textColor="@color/sectionsWords"
+				android:textSize="13sp"
+				android:gravity="right"
+				android:layout_below="@id/second"/>
+
+			<TextView
+				android:id="@+id/timeMilisecondResult"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:background="@drawable/textlines"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:layout_marginRight="10dp"
+				android:textSize="13sp"
+				android:layout_below="@+id/second"
+				android:layout_toRightOf="@+id/second" />
+		</RelativeLayout>
+	</ScrollView>
+
+	<RelativeLayout
+		android:id="@+id/mainAdwords"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_alignParentBottom="true"
+		android:layout_alignParentLeft="true"
+		android:gravity="center"
+		android:paddingBottom="1.0dip"
+		android:paddingTop="0.2dip">
+
+		<com.google.android.gms.ads.AdView
+			android:id="@+id/adView"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			ads:adSize="BANNER"
+			ads:adUnitId="@string/admobValue" />
+	</RelativeLayout>
+</RelativeLayout>

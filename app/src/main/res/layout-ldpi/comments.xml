@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:id="@+id/commentsLayoutSup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="5.0dip">
+
+        <!-- 2 columns -->
+        <RelativeLayout
+            android:id="@+id/commentsInfoTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/backgroundTitle">
+
+            <ImageButton
+                android:id="@+id/commentsBack"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:background="@android:color/transparent"
+                android:layout_alignParentLeft="true"
+                android:layout_alignTop="@+id/commentsTitle"
+                android:layout_alignBottom="@+id/commentsTitle"
+                android:onClick="back"
+                android:src="@drawable/back" />
+
+            <TextView
+                android:id="@+id/commentsTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/backgroundTitle"
+                android:gravity="left|center_vertical|center_horizontal"
+                android:padding="20dp"
+                android:text="@string/comments"
+                android:textColor="@color/white"
+                android:textAppearance="?android:attr/textAppearanceLarge"
+                android:layout_toRightOf="@+id/commentsBack"/>
+
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+    <ScrollView
+        android:id="@+id/scrollComments"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/commentsLayoutSup"
+        android:layout_above="@+id/mainAdwords">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+            android:id="@+id/commentsTitleName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="left|center_vertical|center_horizontal"
+            android:text="@string/commentsName"
+            android:layout_marginTop="25dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:padding="5dp"
+            android:textColor="@color/sectionsWords"
+            android:textAppearance="?android:attr/textAppearanceLarge"/>
+
+            <EditText
+                android:id="@+id/commentsName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/commentsName"
+                android:singleLine="true"
+                android:inputType="textCapWords"
+                android:layout_below="@id/commentsTitleName"
+                android:layout_alignLeft="@+id/commentsTitleName"
+                android:layout_alignRight="@+id/commentsTitleName" />
+
+            <TextView
+                android:id="@+id/commentsTitleEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="left|center_vertical|center_horizontal"
+                android:text="@string/commentsEmail"
+                android:layout_marginTop="25dp"
+                android:layout_marginLeft="20dp"
+                android:layout_marginRight="20dp"
+                android:padding="5dp"
+                android:layout_below="@id/commentsName"
+                android:textColor="@color/sectionsWords"
+                android:textAppearance="?android:attr/textAppearanceLarge"/>
+
+            <EditText
+                android:id="@+id/commentsEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/commentsEmail"
+                android:singleLine="true"
+                android:inputType="textEmailAddress"
+                android:layout_below="@id/commentsTitleEmail"
+                android:layout_alignLeft="@+id/commentsTitleName"
+                android:layout_alignRight="@+id/commentsTitleName" />
+
+            <TextView
+                android:id="@+id/commentsTitleComment"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="left|center_vertical|center_horizontal"
+                android:text="@string/commentsComment"
+                android:layout_marginTop="25dp"
+                android:layout_marginLeft="20dp"
+                android:layout_marginRight="20dp"
+                android:padding="5dp"
+                android:layout_below="@id/commentsEmail"
+                android:textColor="@color/sectionsWords"
+                android:textAppearance="?android:attr/textAppearanceLarge"/>
+
+            <EditText
+                android:id="@+id/commentsComment"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/commentsComment"
+                android:singleLine="true"
+                android:gravity="top|left"
+                android:lines="5"
+                android:inputType="textCapWords|textMultiLine"
+                android:layout_below="@id/commentsTitleComment"
+                android:layout_alignLeft="@+id/commentsTitleName"
+                android:layout_alignRight="@+id/commentsTitleName" />
+
+        </RelativeLayout>
+
+    </ScrollView>
+
+    <RelativeLayout
+        android:id="@+id/mainAdwords"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:gravity="center"
+        android:paddingBottom="1.0dip"
+        android:paddingTop="0.2dip">
+
+        <Button
+            android:id="@+id/commentSend"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/comment"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:textSize="15sp"
+            android:onClick="sendComment"
+            android:textColor="@color/white"
+            android:background="@color/backgroundTitle"
+            android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+
+</RelativeLayout>

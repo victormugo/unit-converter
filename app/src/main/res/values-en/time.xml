@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+	<string-array name="tiempo_elegir">
+	    <item >Años</item>
+	    <item >Meses</item>
+	    <item >Semanas</item>
+	    <item >Días</item>
+	    <item >Horas</item>
+	    <item >Minutos</item>
+	    <item >Segundos</item>
+	    <item >Milisegundos</item>
+    </string-array>
+    
+</resources>

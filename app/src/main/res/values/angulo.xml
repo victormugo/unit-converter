@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="angulos_elegir">
+        <item >Grados</item>
+        <item >Radianes</item>
+        <item >Circulo</item>
+        <item >Gon</item>
+        <item >Angulo Recto</item>
+        <item >Minuto</item>
+        <item >Quadrante</item>
+        <item >Revolución</item>
+        <item >Segundo</item>
+        <item >Sexante</item>
+        <item >Sign</item>
+        <item >Vuelta</item>
+    </string-array>
+
+</resources>

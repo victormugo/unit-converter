@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Conversor de unidades</string>
+
+    <!-- General -->
+    <string name="valor">Valor ...</string>
+
+    <!-- Splash -->
+    <string name="tituloCargando">Conversor de unidades</string>
+    <string name="victormugo">www.victormugo.com</string>
+    <string name="descripcion">victormugo.com</string>
+
+    <!-- Menu -->
+    <string name="menu">MENU</string>
+    <string name="comments">Comentarios</string>
+    <string name="instructions">Funcionamiento</string>
+    <string name="value">Valorar</string>
+    <string name="about">Acerca de</string>
+    <string name="share">Compartir</string>
+    <string name="proVersion">Versión Pro</string>
+
+    <!-- Main -->
+    <string name="salir">Presione de nuevo para salir</string>
+    <string name="tituloMain">CONVERSOR DE UNIDADES</string>
+    <string name="tituloCalculadora">CALCULADORA</string>
+    <string name="tituloTiempo">TIEMPO</string>
+    <string name="tituloVelocidad">VELOCIDAD</string>
+    <string name="tituloLongitud">LONGITUD</string>
+    <string name="tituloEnergia">ENERGIA</string>
+    <string name="tituloTemperatura">TEMPERATURA</string>
+    <string name="tituloFuerza">FUERZA</string>
+    <string name="tituloArea">AREA</string>
+    <string name="tituloAngle">ANGULOS</string>
+    <string name="tituloFrequency">FRECUENCIA</string>
+    <string name="tituloMass">MASA</string>
+    <string name="tituloPressure">PRESION</string>
+    <string name="tituloWeight">VOLUMEN</string>
+    <string name="tituloCurrency">MONEDA</string>
+
+    <!-- Calculadora -->
+    <string name="button0">0</string>
+    <string name="button1">1</string>
+    <string name="button2">2</string>
+    <string name="button3">3</string>
+    <string name="button4">4</string>
+    <string name="button5">5</string>
+    <string name="button6">6</string>
+    <string name="button7">7</string>
+    <string name="button8">8</string>
+    <string name="button9">9</string>
+    <string name="buttonAdd">+</string>
+    <string name="buttonSubtract">-</string>
+    <string name="buttonMultiply">*</string>
+    <string name="buttonDivide">/</string>
+    <string name="buttonToggleSign">+/-</string>
+    <string name="buttonDecimalPoint">.</string>
+    <string name="buttonEquals">=</string>
+    <string name="buttonClear">C</string>
+    <string name="buttonClearMemory">MC</string>
+    <string name="buttonAddToMemory">M+</string>
+    <string name="buttonSubtractFromMemory">M-</string>
+    <string name="buttonRecallMemory">MR</string>
+    <string name="buttonSquareRoot">√</string>
+    <string name="buttonSquared">x²</string>
+    <string name="buttonInvert">1/x</string>
+    <string name="buttonSine">sin</string>
+    <string name="buttonCosine">cos</string>
+    <string name="buttonTangent">tan</string>
+
+    <!-- Angulo -->
+    <string name="angulo1">Grados</string>
+    <string name="angulo2">Radianes</string>
+    <string name="angulo3">Circulo</string>
+    <string name="angulo4">Gon</string>
+    <string name="angulo5">Áng. Recto</string>
+    <string name="angulo6">Minuto</string>
+    <string name="angulo7">Quadrante</string>
+    <string name="angulo8">Revolución</string>
+    <string name="angulo9">Segundo</string>
+    <string name="angulo10">Sexante</string>
+    <string name="angulo11">Sign</string>
+    <string name="angulo12">Vuelta</string>
+
+    <!--Temperatura -->
+    <string name="temperatura1">Celsius:</string>
+    <string name="temperatura2">Kelvin:</string>
+    <string name="temperatura3">Fahrenheit:</string>
+    <string name="temperatura4">Rankine:</string>
+    <string name="temperatura5">Réaumur:</string>
+    <string name="temperatura6">Romer:</string>
+    <string name="temperatura7">Newton:</string>
+    <string name="temperatura8">Delisle:</string>
+
+    <!-- Energia -->
+    <string name="energia1">kwh</string>
+    <string name="energia2">MJ</string>
+    <string name="energia3">KJ</string>
+    <string name="energia4">J</string>
+
+    <!-- Fuerza -->
+    <string name="fuerza1">nNewton</string>
+    <string name="fuerza2">µNewton</string>
+    <string name="fuerza3">mNewton</string>
+    <string name="fuerza4">Newton</string>
+    <string name="fuerza5">kNewton</string>
+    <string name="fuerza6">MNewton</string>
+
+    <!-- Longitud -->
+    <string name="longitud1">Kilometro</string>
+    <string name="longitud2">Metro</string>
+    <string name="longitud3">Decimetro</string>
+    <string name="longitud4">Centimetro</string>
+    <string name="longitud5">Milimetro</string>
+    <string name="longitud6">µMetro</string>
+
+    <!-- Tiempo -->
+    <string name="tiempo1">Año</string>
+    <string name="tiempo2">Mes</string>
+    <string name="tiempo3">Semana</string>
+    <string name="tiempo4">Día</string>
+    <string name="tiempo5">Hora</string>
+    <string name="tiempo6">Minuto</string>
+    <string name="tiempo7">Segundo</string>
+    <string name="tiempo8">Milisegundo</string>
+
+    <!-- Velocidad -->
+    <string name="velocidad1">km/s</string>
+    <string name="velocidad2">m/s</string>
+    <string name="velocidad3">km/h</string>
+    <string name="velocidad4">mm/s</string>
+    <string name="velocidad5">µm/s</string>
+
+    <!-- Area -->
+    <string name="area1">Area1</string>
+    <string name="area2">Area1</string>
+    <string name="area3">Area1</string>
+    <string name="area4">Area1</string>
+    <string name="area5">Area1</string>
+
+    <!-- Currency -->
+
+
+    <!-- About us -->
+    <string name="acerca">Acerca de...</string>
+    <string name="contenidoAbout"><b>Conversor de unidades</b>\n\n</string>
+    <string name="contenidoAbout2"><b>twitter:</b></string>
+    <string name="contenidoAbout6">\@VictorMugo\n\n</string>
+    <string name="contenidoAbout3"><b>contacto:</b></string>
+    <string name="contenidoAbout7">victor@victormugo.com\n\n</string>
+    <string name="contenidoAbout4"><b>web:</b></string>
+    <string name="contenidoAbout8">www.victormugo.com\n\n</string>
+	<string name="contenidoAbout5">Con la aplicación "Conversor de Unidades" podrás convertir diferentes unidades como: tiempo, velocidad, longitud, energía, fuerza y temperatura.
+En conversión de tiempo puedes convertir entre diferentes unidades como años, meses, semanas, días, horas, minutos, segundos y milisegundos.
+En conversión de velocidad puedes convertir entre diferentes unidades como km/s, m/s, km/h, mm/s y microm/s.
+En conversión de longitud puedes convertir entre diferentes unidades como kilómetro, metro, decímetro, centímetro, milímetro y micrómetro.
+En conversor de energía puedes convertir entre diferentes unidades como kiloWattio/hora, KiloJoule, MegaJoule y Joules.
+En conversor de fuerza puedes convertir entre diferentes unidades como nanonewton, micronewton, milinewton, newton, kilonewton y meganewton.
+En conversor de temperatura puedes convertir entre diferentes unidades como grados celsius, kelvin, fahrenheit, rankine, réaumur, romer, newton y delisle.
+Con conversor de Unidades puedes convertir todas las unidades que siempre hayas imaginado.
+
+Se incluye calculadora para poder hacer tus pequeños calculos.\n\n</string>
+
+    <!-- Comments -->
+    <string name="commentsName">Nombre</string>
+    <string name="commentsEmail">Email</string>
+    <string name="commentsComment">Comentario</string>
+    <string name="comment">Comentar</string>
+    <string name="commentsNameError">Falta completar el campo nombre</string>
+    <string name="commentsMailError">Falta completar el campo mail</string>
+    <string name="commentsCommentError">Falta completar el campo comentarios</string>
+
+    <!-- Share -->
+    <string name="download">Descargate la app Conversor de unidades.\n\n<a href="https://play.google.com/store/apps/details?id=com.victormugo.conversorandroid">https://play.google.com/store/apps/details?id=com.victormugo.conversorandroid</a></string>
+
+    <!-- Instrucciones -->
+    <string name="contenidoInstructions">Accede a cualquier categoria y una vez dentro, introduce un valor en el
+    campo valor. A continuación elige una unidad de conversión y automáticamente te aparecerán los valores
+    en pantalla</string>
+
+    <!-- admob -->
+    <!-- <string name="admobValue">ca-app-pub-5354050361031553/9560518629</string> --> <!-- google play -->
+    <string name="admobValue">ca-app-pub-5354050361031553/9065818624</string> <!-- opera -->
+
+</resources>

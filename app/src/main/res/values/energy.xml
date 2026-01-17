@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+	<string-array name="energy_elegir">
+	    <item >Kw/h</item>
+	    <item >MJ</item>
+	    <item >KJ</item>
+	    <item >J</item>
+    </string-array>
+    
+</resources>

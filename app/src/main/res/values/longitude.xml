@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+	<string-array name="longitud_elegir">
+	    <item >Kilometros</item>
+	    <item >Metros</item>
+	    <item >Decímetros</item>
+	    <item >Centímetros</item>
+	    <item >Milímetros</item>
+	    <item >Micrométros</item>
+	    <item >Nanometros</item>
+    </string-array>
+    
+</resources>

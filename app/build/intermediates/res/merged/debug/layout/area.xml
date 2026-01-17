@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" >
+
+    <RelativeLayout
+        android:id="@+id/areaLayoutSup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="5.0dip">
+
+        <!-- 2 columns -->
+        <RelativeLayout
+            android:id="@+id/areaInfoTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/backgroundTitle">
+
+            <ImageButton
+                android:id="@+id/areaBack"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:background="@android:color/transparent"
+                android:layout_alignParentLeft="true"
+                android:layout_alignTop="@+id/tituloArea"
+                android:layout_alignBottom="@+id/tituloArea"
+                android:onClick="back"
+                android:src="@drawable/back" />
+
+            <TextView
+                android:id="@+id/tituloArea"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/backgroundTitle"
+                android:gravity="left|center_vertical|center_horizontal"
+                android:padding="20dp"
+                android:text="@string/tituloArea"
+                android:textColor="@color/white"
+                android:textAppearance="?android:attr/textAppearanceLarge"
+                android:layout_toLeftOf="@+id/areaMenu"
+                android:layout_toRightOf="@+id/areaBack"/>
+
+            <ImageButton
+                android:id="@+id/areaMenu"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:background="@android:color/transparent"
+                android:layout_alignParentRight="true"
+                android:layout_alignTop="@id/tituloArea"
+                android:layout_alignBottom="@id/tituloArea"
+                android:onClick="menu"
+                android:src="@drawable/menu" />
+
+        </RelativeLayout>
+
+        <!-- 2 columns -->
+        <RelativeLayout
+            android:id="@+id/areaDatos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/backgroundSubTitle"
+            android:padding="5dp"
+            android:layout_below="@id/areaInfoTitle">
+
+            <EditText
+                android:id="@+id/editArea"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:hint="@string/valor"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:textColorHint="@color/black"
+                android:inputType="phone"
+                android:maxLength="9"
+                android:digits="1234567890.-"
+                android:background="@android:color/transparent"
+                android:textColor="@color/words"
+                android:padding="20dp"
+                android:numeric="decimal"
+                android:layout_marginRight="10dp"/>
+
+            <Spinner
+                android:id="@+id/spinnerArea"
+                android:layout_width="280dp"
+                android:layout_height="wrap_content"
+                android:drawSelectorOnTop="true"
+                android:layout_alignTop="@+id/editArea"
+                android:layout_toRightOf="@+id/editArea"
+                android:layout_alignBottom="@+id/editArea" />
+
+            <ImageButton
+                android:id="@+id/areaCheck"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:background="@android:color/transparent"
+                android:layout_alignTop="@+id/editArea"
+                android:layout_toRightOf="@+id/spinnerArea"
+                android:layout_alignBottom="@+id/editArea"
+                android:onClick="update"
+                android:src="@drawable/check" />
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+    <ScrollView
+        android:id="@+id/scrollArea"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/areaLayoutSup"
+        android:layout_above="@+id/mainAdwords" >
+
+        <RelativeLayout
+            android:id="@+id/areaTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" >
+
+            <!-- 1 column Kwh -->
+            <TextView
+                android:id="@+id/kwh"
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:text="@string/area1"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/areaKwhResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:layout_marginRight="10dp"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_alignBottom="@+id/kwh"
+                android:layout_toRightOf="@+id/kwh" />
+
+            <!-- 1 column MJ -->
+            <TextView
+                android:id="@+id/mj"
+                android:layout_width="100dip"
+                android:layout_height="match_parent"
+                android:text="@string/area2"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp"
+                android:layout_below="@id/kwh" />
+
+            <TextView
+                android:id="@+id/areaMjResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_below="@+id/areaKwhResult"
+                android:layout_toRightOf="@+id/mj"
+                android:layout_alignRight="@+id/areaKwhResult" />
+
+            <!-- 1 column KJ -->
+            <TextView
+                android:id="@+id/kj"
+                android:layout_width="100dip"
+                android:layout_height="match_parent"
+                android:text="@string/area3"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp"
+                android:layout_below="@id/mj" />
+
+            <TextView
+                android:id="@+id/areaKjResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_below="@+id/areaMjResult"
+                android:layout_toRightOf="@+id/kj"
+                android:layout_alignRight="@+id/areaMjResult" />
+
+            <!-- 1 column J -->
+            <TextView
+                android:id="@+id/j"
+                android:layout_width="100dip"
+                android:layout_height="match_parent"
+                android:text="@string/area4"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp"
+                android:layout_below="@id/kj" />
+
+            <TextView
+                android:id="@+id/areaJResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_below="@+id/areaKjResult"
+                android:layout_toRightOf="@+id/j"
+                android:layout_alignRight="@+id/areaKjResult" />
+        </RelativeLayout>
+
+    </ScrollView>
+
+    <RelativeLayout
+        android:id="@+id/mainAdwords"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:gravity="center"
+        android:paddingBottom="1.0dip"
+        android:paddingTop="0.2dip">
+
+        <com.google.android.gms.ads.AdView
+            android:id="@+id/adView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            ads:adSize="BANNER"
+            ads:adUnitId="@string/admobValue" />
+    </RelativeLayout>
+</RelativeLayout><!-- From: file:/C:/Users/victo_000/StudioProjects/ConversorUnidades/app/src/main/res/layout/area.xml -->

@@ -1,0 +1,443 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Angle" >
+
+    <RelativeLayout
+        android:id="@+id/angleLayoutSup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="5.0dip">
+
+        <!-- 2 columns -->
+        <RelativeLayout
+            android:id="@+id/angleInfoTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/backgroundTitle">
+
+            <ImageButton
+                android:id="@+id/angleBack"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:background="@android:color/transparent"
+                android:layout_alignParentLeft="true"
+                android:layout_alignTop="@+id/tituloAngle"
+                android:layout_alignBottom="@+id/tituloAngle"
+                android:onClick="back"
+                android:src="@drawable/back" />
+
+            <TextView
+                android:id="@+id/tituloAngle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/backgroundTitle"
+                android:gravity="left|center_vertical|center_horizontal"
+                android:padding="20dp"
+                android:text="@string/tituloAngle"
+                android:textColor="@color/white"
+                android:textAppearance="?android:attr/textAppearanceLarge"
+                android:layout_toLeftOf="@+id/angleMenu"
+                android:layout_toRightOf="@+id/angleBack"/>
+
+            <ImageButton
+                android:id="@+id/angleMenu"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:background="@android:color/transparent"
+                android:layout_alignParentRight="true"
+                android:layout_alignTop="@id/tituloAngle"
+                android:layout_alignBottom="@id/tituloAngle"
+                android:onClick="menu"
+                android:src="@drawable/menu" />
+
+        </RelativeLayout>
+
+        <!-- 2 columns -->
+        <RelativeLayout
+            android:id="@+id/angleDatos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/backgroundSubTitle"
+            android:padding="5dp"
+            android:layout_below="@id/angleInfoTitle">
+
+            <EditText
+                android:id="@+id/editAngle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:hint="@string/valor"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:textColorHint="@color/black"
+                android:inputType="phone"
+                android:maxLength="9"
+                android:digits="1234567890.-"
+                android:background="@android:color/transparent"
+                android:textColor="@color/words"
+                android:padding="20dp"
+                android:numeric="decimal"
+                android:layout_marginRight="10dp"/>
+
+            <Spinner
+                android:id="@+id/spinnerAngle"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:drawSelectorOnTop="true"
+                android:layout_alignTop="@+id/editAngle"
+                android:layout_toRightOf="@+id/editAngle"
+                android:layout_alignBottom="@+id/editAngle" />
+
+            <ImageButton
+                android:id="@+id/angleCheck"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:background="@android:color/transparent"
+                android:layout_alignTop="@+id/editAngle"
+                android:layout_toRightOf="@+id/spinnerAngle"
+                android:layout_alignBottom="@+id/editAngle"
+                android:onClick="update"
+                android:src="@drawable/check" />
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+    <ScrollView
+        android:id="@+id/scrollAngle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/angleLayoutSup"
+        android:layout_above="@+id/mainAdwords" >
+
+        <RelativeLayout
+            android:id="@+id/angleTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" >
+
+            <!-- 1 column Grados -->
+            <TextView
+                android:id="@+id/grados"
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:text="@string/angulo1"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/angleGradosResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:layout_marginRight="10dp"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_alignBottom="@+id/grados"
+                android:layout_toRightOf="@+id/grados" />
+
+            <!-- 1 column Radianes -->
+            <TextView
+                android:id="@+id/rad"
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:text="@string/angulo2"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp"
+                android:layout_below="@id/grados" />
+
+            <TextView
+                android:id="@+id/angleRadResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_below="@+id/angleGradosResult"
+                android:layout_toRightOf="@+id/rad"
+                android:layout_alignRight="@+id/angleGradosResult" />
+
+            <!-- 1 column Circulo -->
+            <TextView
+                android:id="@+id/circulo"
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:text="@string/angulo3"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp"
+                android:layout_below="@id/rad" />
+
+            <TextView
+                android:id="@+id/angleCircResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_below="@+id/angleRadResult"
+                android:layout_toRightOf="@+id/circulo"
+                android:layout_alignRight="@+id/angleRadResult" />
+
+            <!-- 1 column Gon -->
+            <TextView
+                android:id="@+id/gon"
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:text="@string/angulo4"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp"
+                android:layout_below="@id/circulo" />
+
+            <TextView
+                android:id="@+id/angleGonResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_below="@+id/angleCircResult"
+                android:layout_toRightOf="@+id/gon"
+                android:layout_alignRight="@+id/angleCircResult" />
+
+            <!-- 1 column Ángulo Recto -->
+            <TextView
+                android:id="@+id/angRec"
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:text="@string/angulo5"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp"
+                android:layout_below="@id/gon" />
+
+            <TextView
+                android:id="@+id/angleAngRecResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_below="@+id/angleGonResult"
+                android:layout_toRightOf="@+id/angRec"
+                android:layout_alignRight="@+id/angleGonResult" />
+
+            <!-- 1 column Minuto -->
+            <TextView
+                android:id="@+id/minuto"
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:text="@string/angulo6"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp"
+                android:layout_below="@id/angRec" />
+
+            <TextView
+                android:id="@+id/angleMinResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_below="@+id/angleAngRecResult"
+                android:layout_toRightOf="@+id/minuto"
+                android:layout_alignRight="@+id/angleAngRecResult" />
+
+            <!-- 1 column Quadrante -->
+            <TextView
+                android:id="@+id/quadrante"
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:text="@string/angulo7"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp"
+                android:layout_below="@id/minuto" />
+
+            <TextView
+                android:id="@+id/angleQuadResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_below="@+id/angleMinResult"
+                android:layout_toRightOf="@+id/quadrante"
+                android:layout_alignRight="@+id/angleMinResult" />
+
+            <!-- 1 column Revolución -->
+            <TextView
+                android:id="@+id/revolucion"
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:text="@string/angulo8"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp"
+                android:layout_below="@id/quadrante" />
+
+            <TextView
+                android:id="@+id/angleRevoResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_below="@+id/angleQuadResult"
+                android:layout_toRightOf="@+id/revolucion"
+                android:layout_alignRight="@+id/angleQuadResult" />
+
+            <!-- 1 column Segundo -->
+            <TextView
+                android:id="@+id/segundo"
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:text="@string/angulo9"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp"
+                android:layout_below="@id/revolucion" />
+
+            <TextView
+                android:id="@+id/angleSegResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_below="@+id/angleRevoResult"
+                android:layout_toRightOf="@+id/segundo"
+                android:layout_alignRight="@+id/angleRevoResult" />
+
+            <!-- 1 column Sexante -->
+            <TextView
+                android:id="@+id/sexante"
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:text="@string/angulo10"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp"
+                android:layout_below="@id/segundo" />
+
+            <TextView
+                android:id="@+id/angleSexResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_below="@+id/angleSegResult"
+                android:layout_toRightOf="@+id/sexante"
+                android:layout_alignRight="@+id/angleSegResult" />
+
+            <!-- 1 column Sign -->
+            <TextView
+                android:id="@+id/sign"
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:text="@string/angulo11"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp"
+                android:layout_below="@id/sexante" />
+
+            <TextView
+                android:id="@+id/angleSignResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_below="@+id/angleSexResult"
+                android:layout_toRightOf="@+id/sign"
+                android:layout_alignRight="@+id/angleSexResult" />
+
+            <!-- 1 column Vuelta -->
+            <TextView
+                android:id="@+id/vuelta"
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:text="@string/angulo12"
+                android:padding="12dp"
+                android:gravity="right"
+                android:textColor="@color/sectionsWords"
+                android:textSize="13sp"
+                android:layout_below="@id/sign" />
+
+            <TextView
+                android:id="@+id/angleVueltaResult"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dip"
+                android:maxLines="1"
+                android:textColor="@color/black"
+                android:textSize="13sp"
+                android:background="@drawable/textlines"
+                android:layout_below="@+id/angleSignResult"
+                android:layout_toRightOf="@+id/vuelta"
+                android:layout_alignRight="@+id/angleSignResult" />
+
+        </RelativeLayout>
+    </ScrollView>
+
+    <RelativeLayout
+        android:id="@+id/mainAdwords"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:gravity="center"
+        android:paddingBottom="1.0dip"
+        android:paddingTop="0.2dip">
+
+        <com.google.android.gms.ads.AdView
+            android:id="@+id/adView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            ads:adSize="BANNER"
+            ads:adUnitId="@string/admobValue" />
+    </RelativeLayout>
+</RelativeLayout>

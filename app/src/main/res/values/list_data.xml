@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <resources>
+        <string-array name="tipo">
+            <item>Tiempo</item>
+            <item>Longitud</item>
+            <item>Velocidad</item>
+            <item>Energia</item>
+            <item>Temperatura</item>
+            <item>Area</item>
+            <item>Ángulo</item>
+            
+        </string-array>
+    </resources>

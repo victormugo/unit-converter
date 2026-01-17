@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+	<string-array name="temperatura_elegir">
+	    <item>Celsius</item>
+	    <item>Kelvin</item>
+	    <item>Fahrenheit</item>
+	    <item>Rankine</item>
+	    <item>Réaumur</item>
+	    <item>Romer</item>
+	    <item>Newton</item>
+	    <item>Delisle</item>
+    </string-array>
+    
+</resources>

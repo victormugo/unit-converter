@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Unit Converter</string>
+
+    <!-- General -->
+    <string name="valor">Value ...</string>
+
+    <!-- Splash -->
+    <string name="tituloCargando">Unit Converter</string>
+    <string name="victormugo">www.victormugo.com</string>
+    <string name="descripcion">victormugo.com</string>
+
+    <!-- Menu -->
+    <string name="menu">MENU</string>
+    <string name="comments">Comments</string>
+    <string name="instructions">Instructions</string>
+    <string name="value">Value</string>
+    <string name="about">About</string>
+    <string name="share">Share</string>
+    <string name="proVersion">Pro version</string>
+
+    <!-- Main -->
+    <string name="salir">Press again to exit</string>
+    <string name="tituloMain">UNIT CONVERTER</string>
+    <string name="tituloCalculadora">CALCULATOR</string>
+    <string name="tituloTiempo">TIME</string>
+    <string name="tituloVelocidad">VELOCITY</string>
+    <string name="tituloLongitud">LONGITUDE</string>
+    <string name="tituloEnergia">ENERGY</string>
+    <string name="tituloTemperatura">TEMPERATURE</string>
+    <string name="tituloFuerza">FORCE</string>
+    <string name="tituloArea">AREA</string>
+    <string name="tituloAngle">ANGLES</string>
+    <string name="tituloFrequency">FREQUENCY</string>
+    <string name="tituloMass">MASS</string>
+    <string name="tituloPressure">PRESSURE</string>
+    <string name="tituloWeight">WEIGHT</string>
+
+    <!-- Calculadora -->
+    <string name="button0">0</string>
+    <string name="button1">1</string>
+    <string name="button2">2</string>
+    <string name="button3">3</string>
+    <string name="button4">4</string>
+    <string name="button5">5</string>
+    <string name="button6">6</string>
+    <string name="button7">7</string>
+    <string name="button8">8</string>
+    <string name="button9">9</string>
+    <string name="buttonAdd">+</string>
+    <string name="buttonSubtract">-</string>
+    <string name="buttonMultiply">*</string>
+    <string name="buttonDivide">/</string>
+    <string name="buttonToggleSign">+/-</string>
+    <string name="buttonDecimalPoint">.</string>
+    <string name="buttonEquals">=</string>
+    <string name="buttonClear">C</string>
+    <string name="buttonClearMemory">MC</string>
+    <string name="buttonAddToMemory">M+</string>
+    <string name="buttonSubtractFromMemory">M-</string>
+    <string name="buttonRecallMemory">MR</string>
+    <string name="buttonSquareRoot">√</string>
+    <string name="buttonSquared">x²</string>
+    <string name="buttonInvert">1/x</string>
+    <string name="buttonSine">sin</string>
+    <string name="buttonCosine">cos</string>
+    <string name="buttonTangent">tan</string>
+
+    <!--Temperatura -->
+    <string name="temperatura1">Celsius:</string>
+    <string name="temperatura2">Kelvin:</string>
+    <string name="temperatura3">Fahrenheit:</string>
+    <string name="temperatura4">Rankine:</string>
+    <string name="temperatura5">Réaumur:</string>
+    <string name="temperatura6">Romer:</string>
+    <string name="temperatura7">Newton:</string>
+    <string name="temperatura8">Delisle:</string>
+
+    <!-- Energia -->
+    <string name="energia1">kw/h</string>
+    <string name="energia2">MJ</string>
+    <string name="energia3">KJ</string>
+    <string name="energia4">J</string>
+
+    <!-- Fuerza -->
+    <string name="fuerza1">nNewton</string>
+    <string name="fuerza2">µNewton</string>
+    <string name="fuerza3">mNewton</string>
+    <string name="fuerza4">Newton</string>
+    <string name="fuerza5">kNewton</string>
+    <string name="fuerza6">MNewton</string>
+
+    <!-- Longitud -->
+    <string name="longitud1">Kilometer</string>
+    <string name="longitud2">Meter</string>
+    <string name="longitud3">Decimeter</string>
+    <string name="longitud4">Centimeter</string>
+    <string name="longitud5">Milimeter</string>
+    <string name="longitud6">µMeter</string>
+
+    <!-- Tiempo -->
+    <string name="tiempo1">Year</string>
+    <string name="tiempo2">Mont</string>
+    <string name="tiempo3">Week</string>
+    <string name="tiempo4">Day</string>
+    <string name="tiempo5">Hour</string>
+    <string name="tiempo6">Minute</string>
+    <string name="tiempo7">Second</string>
+    <string name="tiempo8">Milisecond</string>
+
+    <!-- Velocidad -->
+    <string name="velocidad1">km/s</string>
+    <string name="velocidad2">m/s</string>
+    <string name="velocidad3">km/h</string>
+    <string name="velocidad4">mm/s</string>
+    <string name="velocidad5">µm/s</string>
+
+    <!-- About us -->
+    <string name="acerca">About us...</string>
+    <string name="contenidoAbout"><b>Unit Conversor</b>\n\n</string>
+    <string name="contenidoAbout2"><b>twitter:</b></string>
+    <string name="contenidoAbout6">\@VictorMugo\n\n</string>
+    <string name="contenidoAbout3"><b>contact:</b></string>
+    <string name="contenidoAbout7">victor@victormugo.com\n\n</string>
+    <string name="contenidoAbout4"><b>web:</b></string>
+    <string name="contenidoAbout8">www.victormugo.com\n\n</string>
+	<string name="contenidoAbout5">With the "Unit Converter" application you can convert different units such as time, speed, length, energy, strength and temperature.
+In time conversion you can convert between different units such as years, months, weeks, days, hours, minutes, seconds and milliseconds.
+In rate conversion you can convert between different units as km / s, m / s, km / h, mm / s microm / s.
+In length conversion you can convert between different units as kilometer, meter, decimeter, centimeter, millimeter and micrometer.
+In energy converter you can convert between different units as kiloWattio / hour, kilojoule, MegaJoule and Joules.
+In power converter you can convert between different units as nanonewton, micronewton, millinewton, newton, kilonewton and meganewton.
+In temperature converter you can convert between different units as degrees Celsius, Kelvin, Fahrenheit, Rankine, Reaumur, Romer, newton and Delisle.
+With Unit Converter, you can convert all units have always imagined.
+
+calculator is included to make your small calculations.\n\n</string>
+
+    <!-- Comments -->
+    <string name="commentsName">Name</string>
+    <string name="commentsEmail">Email</string>
+    <string name="commentsComment">Comentario</string>
+    <string name="comment">Comments</string>
+    <string name="commentsNameError">Field name is incomplete</string>
+    <string name="commentsMailError">Field mail is incomplete</string>
+    <string name="commentsCommentError">Field comments is incomplete</string>
+
+    <!-- Share -->
+    <string name="download">Download unit converter app.\n\n<a href="https://play.google.com/store/apps/details?id=com.victormugo.conversorandroid">https://play.google.com/store/apps/details?id=com.victormugo.conversorandroid</a></string>
+
+    <!-- Instrucciones -->
+    <string name="contenidoInstructions">Access any category and once inside, you enter a value in the
+    field value. Then choose a conversion unit and the values ​​will appear automatically
+    screen</string>
+
+    <!-- admob -->
+    <!-- <string name="admobValue">ca-app-pub-5354050361031553/9560518629</string> --> <!-- google play -->
+    <string name="admobValue">ca-app-pub-5354050361031553/9065818624</string> <!-- opera -->
+
+</resources>

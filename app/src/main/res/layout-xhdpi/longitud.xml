@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".LongitudView" >
+
+	<RelativeLayout
+		android:id="@+id/longitudeLayoutSup"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:paddingBottom="5.0dip">
+
+		<!-- 2 columns -->
+		<RelativeLayout
+			android:id="@+id/longitudeInfoTitle"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:background="@color/backgroundTitle">
+
+			<ImageButton
+				android:id="@+id/longitudeBack"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="10dp"
+				android:background="@android:color/transparent"
+				android:layout_alignParentLeft="true"
+				android:layout_alignTop="@+id/tituloLongitud"
+				android:layout_alignBottom="@+id/tituloLongitud"
+				android:onClick="back"
+				android:src="@drawable/back" />
+
+			<TextView
+				android:id="@+id/tituloLongitud"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:background="@color/backgroundTitle"
+				android:gravity="left|center_vertical|center_horizontal"
+				android:padding="20dp"
+				android:text="@string/tituloLongitud"
+				android:textColor="@color/white"
+				android:textAppearance="?android:attr/textAppearanceLarge"
+				android:layout_toLeftOf="@+id/longitudeMenu"
+				android:layout_toRightOf="@+id/longitudeBack"/>
+
+			<ImageButton
+				android:id="@+id/longitudeMenu"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="10dp"
+				android:background="@android:color/transparent"
+				android:layout_alignParentRight="true"
+				android:layout_alignTop="@id/tituloLongitud"
+				android:layout_alignBottom="@id/tituloLongitud"
+				android:onClick="menu"
+				android:src="@drawable/menu" />
+
+		</RelativeLayout>
+
+		<!-- 2 columns -->
+		<RelativeLayout
+			android:id="@+id/longitudeDatos"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:background="@color/backgroundSubTitle"
+			android:padding="5dp"
+			android:layout_below="@id/longitudeInfoTitle">
+
+			<EditText
+				android:id="@+id/editLongitude"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:hint="@string/valor"
+				android:ellipsize="end"
+				android:maxLines="1"
+				android:singleLine="true"
+				android:textColorHint="@color/black"
+				android:inputType="phone"
+				android:maxLength="9"
+				android:digits="1234567890.-"
+				android:background="@android:color/transparent"
+				android:textColor="@color/words"
+				android:padding="20dp"
+				android:numeric="decimal"
+				android:layout_marginRight="10dp" />
+
+			<Spinner
+				android:id="@+id/spinnerLongitude"
+				android:layout_width="200dp"
+				android:layout_height="wrap_content"
+				android:drawSelectorOnTop="true"
+				android:layout_marginTop="5dp"
+				android:layout_alignTop="@+id/editLongitude"
+				android:layout_toRightOf="@+id/editLongitude"
+				android:layout_alignBottom="@+id/editLongitude" />
+
+			<ImageButton
+				android:id="@+id/longitudeCheck"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:padding="10dp"
+				android:background="@android:color/transparent"
+				android:layout_alignTop="@+id/editLongitude"
+				android:layout_toRightOf="@+id/spinnerLongitude"
+				android:layout_alignBottom="@+id/editLongitude"
+				android:onClick="update"
+				android:src="@drawable/check" />
+		</RelativeLayout>
+    </RelativeLayout>
+    
+	<ScrollView
+		android:id="@+id/scrollLongitude"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_below="@id/longitudeLayoutSup"
+		android:layout_above="@+id/mainAdwords"  >
+	    
+	    <RelativeLayout
+	        android:layout_width="match_parent"
+	        android:layout_height="wrap_content">
+
+			<!-- 1 column Kilometro -->
+			<TextView
+				android:id="@+id/kilometro"
+				android:layout_width="98dp"
+				android:layout_height="match_parent"
+				android:text="@string/longitud1"
+				android:padding="12dp"
+				android:gravity="right"
+				android:textColor="@color/sectionsWords"
+				android:textSize="13sp" />
+
+			<TextView
+				android:id="@+id/longitudeKilometroResult"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:layout_marginRight="10dp"
+				android:textSize="13sp"
+				android:background="@drawable/textlines"
+				android:layout_alignBottom="@+id/kilometro"
+				android:layout_toRightOf="@+id/kilometro" />
+
+			<!-- 1 column Metro -->
+			<TextView
+				android:id="@+id/metro"
+				android:layout_width="98dp"
+				android:layout_height="match_parent"
+				android:text="@string/longitud2"
+				android:padding="12dp"
+				android:gravity="right"
+				android:textColor="@color/sectionsWords"
+				android:layout_below="@id/kilometro"
+				android:textSize="13sp" />
+
+			<TextView
+				android:id="@+id/longitudeMetroResult"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:textSize="13sp"
+				android:background="@drawable/textlines"
+				android:layout_below="@+id/longitudeKilometroResult"
+				android:layout_toRightOf="@+id/kilometro"
+				android:layout_alignRight="@+id/longitudeKilometroResult" />
+
+			<!-- 1 column Decimetro -->
+			<TextView
+				android:id="@+id/decimetro"
+				android:layout_width="98dp"
+				android:layout_height="match_parent"
+				android:text="@string/longitud3"
+				android:padding="12dp"
+				android:gravity="right"
+				android:textColor="@color/sectionsWords"
+				android:layout_below="@id/metro"
+				android:textSize="13sp" />
+
+			<TextView
+				android:id="@+id/longitudeDecimetroResult"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:textSize="13sp"
+				android:background="@drawable/textlines"
+				android:layout_below="@+id/longitudeMetroResult"
+				android:layout_toRightOf="@+id/metro"
+				android:layout_alignRight="@+id/longitudeMetroResult" />
+
+			<!-- 1 column Centimetro -->
+			<TextView
+				android:id="@+id/centimetro"
+				android:layout_width="98dp"
+				android:layout_height="match_parent"
+				android:text="@string/longitud4"
+				android:padding="12dp"
+				android:gravity="right"
+				android:textColor="@color/sectionsWords"
+				android:layout_below="@id/decimetro"
+				android:textSize="13sp"  />
+
+			<TextView
+				android:id="@+id/longitudeCentimetroResult"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:textSize="13sp"
+				android:background="@drawable/textlines"
+				android:layout_below="@+id/longitudeDecimetroResult"
+				android:layout_toRightOf="@+id/decimetro"
+				android:layout_alignRight="@+id/longitudeDecimetroResult" />
+
+			<!-- 1 column Milimetro -->
+			<TextView
+				android:id="@+id/milimetro"
+				android:layout_width="98dp"
+				android:layout_height="match_parent"
+				android:text="@string/longitud5"
+				android:padding="12dp"
+				android:gravity="right"
+				android:textColor="@color/sectionsWords"
+				android:layout_below="@id/centimetro"
+				android:textSize="13sp" />
+
+			<TextView
+				android:id="@+id/longitudeMilimetroResult"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:textSize="13sp"
+				android:background="@drawable/textlines"
+				android:layout_below="@+id/longitudeCentimetroResult"
+				android:layout_toRightOf="@+id/milimetro"
+				android:layout_alignRight="@+id/longitudeCentimetroResult" />
+
+			<!-- 1 column Micrometro -->
+			<TextView
+				android:id="@+id/micrometro"
+				android:layout_width="98dp"
+				android:layout_height="match_parent"
+				android:text="@string/longitud6"
+				android:padding="12dp"
+				android:gravity="right"
+				android:textColor="@color/sectionsWords"
+				android:layout_below="@id/milimetro"
+				android:textSize="13sp"  />
+
+			<TextView
+				android:id="@+id/longitudeMicrometroResult"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:padding="12dip"
+				android:maxLines="1"
+				android:textColor="@color/black"
+				android:textSize="13sp"
+				android:background="@drawable/textlines"
+				android:layout_below="@+id/longitudeMilimetroResult"
+				android:layout_toRightOf="@+id/micrometro"
+				android:layout_alignRight="@+id/longitudeMilimetroResult"  />
+  		</RelativeLayout>
+  	</ScrollView>
+
+	<RelativeLayout
+		android:id="@+id/mainAdwords"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_alignParentBottom="true"
+		android:layout_alignParentLeft="true"
+		android:gravity="center"
+		android:paddingBottom="1.0dip"
+		android:paddingTop="0.2dip">
+
+		<com.google.android.gms.ads.AdView
+			android:id="@+id/adView"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			ads:adSize="BANNER"
+			ads:adUnitId="@string/admobValue" />
+	</RelativeLayout>
+</RelativeLayout>

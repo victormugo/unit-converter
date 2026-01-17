@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- From: file:/C:/Users/victo_000/StudioProjects/ConversorUnidades/app/src/main/res/values-en/area_data.xml -->
+    <eat-comment/>
+    <string-array name="area_elegir">
+	    <item>Html.fromHtml("<sup>2</sup>")</item>
+    </string-array>
+    <!-- From: file:/C:/Users/victo_000/StudioProjects/ConversorUnidades/app/src/main/res/values-en/energy_data.xml -->
+    <eat-comment/>
+    <string-array name="energy_elegir">
+	    <item>Kw/h</item>
+	    <item>MJ</item>
+	    <item>KJ</item>
+	    <item>J</item>
+    </string-array>
+    <!-- From: file:/C:/Users/victo_000/StudioProjects/ConversorUnidades/app/src/main/res/values-en/fuerza_data.xml -->
+    <eat-comment/>
+    <string-array name="fuerza_elegir">
+		<item>nNewton</item>
+		<item>µNewton</item>
+		<item>mNewton</item>
+		<item>Newton</item>
+		<item>kNewton</item>
+		<item>MNewton</item>
+    </string-array>
+    <!-- From: file:/C:/Users/victo_000/StudioProjects/ConversorUnidades/app/src/main/res/values-en/longitud_data.xml -->
+    <eat-comment/>
+    <string-array name="longitud_elegir">
+	    <item>Kilometres</item>
+	    <item>Meters</item>
+	    <item>Decimeters</item>
+	    <item>Centimeters</item>
+	    <item>Milímeters</item>
+	    <item>Microeters</item>
+	    <item>Nanómeters</item>
+    </string-array>
+    <!-- From: file:/C:/Users/victo_000/StudioProjects/ConversorUnidades/app/src/main/res/values-en/temperatura_data.xml -->
+    <eat-comment/>
+    <string-array name="temperatura_elegir">
+	    <item>Celsius</item>
+	    <item>Kelvin</item>
+	    <item>Fahrenheit</item>
+	    <item>Rankine</item>
+	    <item>Réaumur</item>
+	    <item>Romer</item>
+	    <item>Newton</item>
+	    <item>Delisle</item>
+    </string-array>
+    <!-- From: file:/C:/Users/victo_000/StudioProjects/ConversorUnidades/app/src/main/res/values-en/tiempo_data.xml -->
+    <eat-comment/>
+    <string-array name="tiempo_elegir">
+	    <item>Años</item>
+	    <item>Meses</item>
+	    <item>Semanas</item>
+	    <item>Días</item>
+	    <item>Horas</item>
+	    <item>Minutos</item>
+	    <item>Segundos</item>
+	    <item>Milisegundos</item>
+    </string-array>
+    <!-- From: file:/C:/Users/victo_000/StudioProjects/ConversorUnidades/app/src/main/res/values-en/list_data.xml -->
+    <eat-comment/>
+    <string-array name="tipo">
+            
+            <item>Tiempo</item>
+            <item>Longitud</item>
+            <item>Velocidad</item>
+            <item>Energia</item>
+            <item>Temperatura</item>
+            <item>Area</item>
+            
+        </string-array>
+    <!-- From: file:/C:/Users/victo_000/StudioProjects/ConversorUnidades/app/src/main/res/values-en/velocidad_data.xml -->
+    <eat-comment/>
+    <string-array name="velocidad_elegir">
+	    <item>km/s</item>
+	    <item>m/s</item>
+	    <item>km/h</item>
+	    <item>mm/s</item>
+	    <item>µ/s</item>
+    </string-array>
+    <!-- From: file:/C:/Users/victo_000/StudioProjects/ConversorUnidades/app/src/main/res/values-en/strings.xml -->
+    <eat-comment/>
+    <string name="about">About</string>
+    <string name="acerca">About us...</string>
+    <string name="admobValue">ca-app-pub-5354050361031553/9065818624</string>
+    <string name="app_name">Unit Converter</string>
+    <string name="button0">0</string>
+    <string name="button1">1</string>
+    <string name="button2">2</string>
+    <string name="button3">3</string>
+    <string name="button4">4</string>
+    <string name="button5">5</string>
+    <string name="button6">6</string>
+    <string name="button7">7</string>
+    <string name="button8">8</string>
+    <string name="button9">9</string>
+    <string name="buttonAdd">+</string>
+    <string name="buttonAddToMemory">M+</string>
+    <string name="buttonClear">C</string>
+    <string name="buttonClearMemory">MC</string>
+    <string name="buttonCosine">cos</string>
+    <string name="buttonDecimalPoint">.</string>
+    <string name="buttonDivide">/</string>
+    <string name="buttonEquals">=</string>
+    <string name="buttonInvert">1/x</string>
+    <string name="buttonMultiply">*</string>
+    <string name="buttonRecallMemory">MR</string>
+    <string name="buttonSine">sin</string>
+    <string name="buttonSquareRoot">√</string>
+    <string name="buttonSquared">x²</string>
+    <string name="buttonSubtract">-</string>
+    <string name="buttonSubtractFromMemory">M-</string>
+    <string name="buttonTangent">tan</string>
+    <string name="buttonToggleSign">+/-</string>
+    <string name="comment">Comments</string>
+    <string name="comments">Comments</string>
+    <string name="commentsComment">Comentario</string>
+    <string name="commentsCommentError">Field comments is incomplete</string>
+    <string name="commentsEmail">Email</string>
+    <string name="commentsMailError">Field mail is incomplete</string>
+    <string name="commentsName">Name</string>
+    <string name="commentsNameError">Field name is incomplete</string>
+    <string name="contenidoAbout"><b>Unit Conversor</b>\n\n</string>
+    <string name="contenidoAbout2"><b>twitter:</b></string>
+    <string name="contenidoAbout3"><b>contact:</b></string>
+    <string name="contenidoAbout4"><b>web:</b></string>
+    <string name="contenidoAbout5">With the "Unit Converter" application you can convert different units such as time, speed, length, energy, strength and temperature.
+In time conversion you can convert between different units such as years, months, weeks, days, hours, minutes, seconds and milliseconds.
+In rate conversion you can convert between different units as km / s, m / s, km / h, mm / s microm / s.
+In length conversion you can convert between different units as kilometer, meter, decimeter, centimeter, millimeter and micrometer.
+In energy converter you can convert between different units as kiloWattio / hour, kilojoule, MegaJoule and Joules.
+In power converter you can convert between different units as nanonewton, micronewton, millinewton, newton, kilonewton and meganewton.
+In temperature converter you can convert between different units as degrees Celsius, Kelvin, Fahrenheit, Rankine, Reaumur, Romer, newton and Delisle.
+With Unit Converter, you can convert all units have always imagined.
+
+calculator is included to make your small calculations.\n\n</string>
+    <string name="contenidoAbout6">\@VictorMugo\n\n</string>
+    <string name="contenidoAbout7">victor@victormugo.com\n\n</string>
+    <string name="contenidoAbout8">www.victormugo.com\n\n</string>
+    <string name="contenidoInstructions">Access any category and once inside, you enter a value in the
+    field value. Then choose a conversion unit and the values ​​will appear automatically
+    screen</string>
+    <string name="descripcion">victormugo.com</string>
+    <string name="download">Download unit converter app.\n\n<a href="https://play.google.com/store/apps/details?id=com.victormugo.conversorandroid">https://play.google.com/store/apps/details?id=com.victormugo.conversorandroid</a></string>
+    <string name="energia1">kw/h</string>
+    <string name="energia2">MJ</string>
+    <string name="energia3">KJ</string>
+    <string name="energia4">J</string>
+    <string name="fuerza1">nNewton</string>
+    <string name="fuerza2">µNewton</string>
+    <string name="fuerza3">mNewton</string>
+    <string name="fuerza4">Newton</string>
+    <string name="fuerza5">kNewton</string>
+    <string name="fuerza6">MNewton</string>
+    <string name="instructions">Instructions</string>
+    <string name="longitud1">Kilometer</string>
+    <string name="longitud2">Meter</string>
+    <string name="longitud3">Decimeter</string>
+    <string name="longitud4">Centimeter</string>
+    <string name="longitud5">Milimeter</string>
+    <string name="longitud6">µMeter</string>
+    <string name="menu">MENU</string>
+    <string name="proVersion">Pro version</string>
+    <string name="salir">Press again to exit</string>
+    <string name="share">Share</string>
+    <string name="temperatura1">Celsius:</string>
+    <string name="temperatura2">Kelvin:</string>
+    <string name="temperatura3">Fahrenheit:</string>
+    <string name="temperatura4">Rankine:</string>
+    <string name="temperatura5">Réaumur:</string>
+    <string name="temperatura6">Romer:</string>
+    <string name="temperatura7">Newton:</string>
+    <string name="temperatura8">Delisle:</string>
+    <string name="tiempo1">Year</string>
+    <string name="tiempo2">Mont</string>
+    <string name="tiempo3">Week</string>
+    <string name="tiempo4">Day</string>
+    <string name="tiempo5">Hour</string>
+    <string name="tiempo6">Minute</string>
+    <string name="tiempo7">Second</string>
+    <string name="tiempo8">Milisecond</string>
+    <string name="tituloArea">AREA</string>
+    <string name="tituloCalculadora">CALCULATOR</string>
+    <string name="tituloCargando">Unit Converter</string>
+    <string name="tituloEnergia">ENERGY</string>
+    <string name="tituloFuerza">FORCE</string>
+    <string name="tituloLongitud">LONGITUDE</string>
+    <string name="tituloMain">UNIT CONVERTER</string>
+    <string name="tituloTemperatura">TEMPERATURE</string>
+    <string name="tituloTiempo">TIME</string>
+    <string name="tituloVelocidad">VELOCITY</string>
+    <string name="valor">Value ...</string>
+    <string name="value">Value</string>
+    <string name="velocidad1">km/s</string>
+    <string name="velocidad2">m/s</string>
+    <string name="velocidad3">km/h</string>
+    <string name="velocidad4">mm/s</string>
+    <string name="velocidad5">µm/s</string>
+    <string name="victormugo">www.victormugo.com</string>
+</resources>

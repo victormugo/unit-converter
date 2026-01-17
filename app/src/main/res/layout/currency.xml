@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" >
+
+    <RelativeLayout
+        android:id="@+id/currencyLayoutSup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="5.0dip">
+
+        <!-- 2 columns -->
+        <RelativeLayout
+            android:id="@+id/currencyInfoTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/backgroundTitle">
+
+            <ImageButton
+                android:id="@+id/currencyBack"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:background="@android:color/transparent"
+                android:layout_alignParentLeft="true"
+                android:layout_alignTop="@+id/tituloCurrency"
+                android:layout_alignBottom="@+id/tituloCurrency"
+                android:onClick="back"
+                android:src="@drawable/back" />
+
+            <TextView
+                android:id="@+id/tituloCurrency"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/backgroundTitle"
+                android:gravity="left|center_vertical|center_horizontal"
+                android:padding="20dp"
+                android:text="@string/tituloCurrency"
+                android:textColor="@color/white"
+                android:textAppearance="?android:attr/textAppearanceLarge"
+                android:layout_toLeftOf="@+id/currencyMenu"
+                android:layout_toRightOf="@+id/currencyBack"/>
+
+            <ImageButton
+                android:id="@+id/currencyMenu"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:background="@android:color/transparent"
+                android:layout_alignParentRight="true"
+                android:layout_alignTop="@id/tituloCurrency"
+                android:layout_alignBottom="@id/tituloCurrency"
+                android:onClick="menu"
+                android:src="@drawable/menu" />
+
+        </RelativeLayout>
+
+        <!-- 2 columns -->
+        <RelativeLayout
+            android:id="@+id/currencyDatos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/backgroundSubTitle"
+            android:padding="5dp"
+            android:layout_below="@id/currencyInfoTitle">
+
+            <Spinner
+                android:id="@+id/spinnerCurrencyFrom"
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:drawSelectorOnTop="true"
+                android:layout_alignTop="@+id/editCurrency"
+                android:layout_alignBottom="@+id/editCurrency" />
+
+            <EditText
+                android:id="@+id/editCurrency"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:hint="@string/valor"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:textColorHint="@color/black"
+                android:inputType="phone"
+                android:maxLength="9"
+                android:digits="1234567890.-"
+                android:background="@android:color/transparent"
+                android:textColor="@color/words"
+                android:padding="20dp"
+                android:numeric="decimal"
+                android:layout_alignParentTop="true"
+                android:layout_toRightOf="@+id/spinnerCurrencyFrom" />
+
+            <Spinner
+                android:id="@+id/spinnerCurrencyTo"
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:drawSelectorOnTop="true"
+                android:layout_alignTop="@+id/editCurrency"
+                android:layout_toRightOf="@+id/editCurrency"
+                android:layout_alignBottom="@+id/editCurrency" />
+
+            <ImageButton
+                android:id="@+id/currencyCheck"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:background="@android:color/transparent"
+                android:layout_alignTop="@+id/editCurrency"
+                android:layout_toRightOf="@+id/spinnerCurrencyTo"
+                android:layout_alignBottom="@+id/editCurrency"
+                android:onClick="update"
+                android:src="@drawable/check" />
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+</RelativeLayout>

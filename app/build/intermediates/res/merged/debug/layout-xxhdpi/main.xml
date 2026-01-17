@@ -1,0 +1,354 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+
+    <!-- 2 columns -->
+    <RelativeLayout
+        android:id="@+id/mainInfoTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/backgroundTitle">
+
+        <TextView
+            android:id="@+id/tituloMain"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/backgroundTitle"
+            android:gravity="left"
+            android:padding="20dp"
+            android:text="@string/tituloMain"
+            android:textColor="@color/white"
+            android:textAppearance="?android:attr/textAppearanceLarge"
+            android:layout_toLeftOf="@+id/mainMenu" />
+
+        <ImageButton
+            android:id="@+id/mainMenu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:background="@android:color/transparent"
+            android:layout_alignParentRight="true"
+            android:layout_alignTop="@id/tituloMain"
+            android:layout_alignBottom="@id/tituloMain"
+            android:onClick="menu"
+            android:src="@drawable/menu" />
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/mainAdwords"
+        android:layout_below="@id/mainInfoTitle" >
+
+        <TableLayout
+            android:id="@+id/mainLayoutOpciones"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="0,1">
+
+            <TableRow
+                android:id="@+id/mainLayoutOpciones1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!-- Calculadora -->
+                <Button
+                    android:id="@+id/mainCalculadora"
+                    android:layout_height="wrap_content"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_column="0"
+                    android:padding="10dp"
+                    android:drawableTop="@drawable/calculator"
+                    android:background="@drawable/buttonborder"
+                    android:clickable="true"
+                    android:gravity="center_horizontal|center_vertical"
+                    android:onClick="notification"
+                    android:text="@string/tituloCalculadora"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColor="@color/words" />
+
+                <!-- Tiempo -->
+                <Button
+                    android:id="@+id/mainTiempo"
+                    android:layout_height="wrap_content"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_below="@+id/mainCalculadora"
+                    android:layout_column="1"
+                    android:padding="10dp"
+                    android:drawableTop="@drawable/time"
+                    android:background="@drawable/buttonborder"
+                    android:clickable="true"
+                    android:gravity="center_horizontal|center_vertical"
+                    android:onClick="notification"
+                    android:text="@string/tituloTiempo"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColor="@color/words" />
+
+            </TableRow>
+
+            <TableRow
+                android:id="@+id/mainLayoutOpciones2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!-- Velocidad -->
+                <Button
+                    android:id="@+id/mainVelocidad"
+                    android:layout_height="wrap_content"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_below="@+id/mainTiempo"
+                    android:layout_column="0"
+                    android:padding="10dp"
+                    android:drawableTop="@drawable/velocity"
+                    android:background="@drawable/buttonborder"
+                    android:clickable="true"
+                    android:gravity="center_horizontal|center_vertical"
+                    android:onClick="notification"
+                    android:text="@string/tituloVelocidad"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColor="@color/words" />
+
+                <!-- Longitud -->
+                <Button
+                    android:id="@+id/mainLongitud"
+                    android:layout_height="wrap_content"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_below="@+id/mainVelocidad"
+                    android:layout_column="1"
+                    android:padding="10dp"
+                    android:drawableTop="@drawable/longitude"
+                    android:background="@drawable/buttonborder"
+                    android:clickable="true"
+                    android:gravity="center_horizontal|center_vertical"
+                    android:onClick="notification"
+                    android:text="@string/tituloLongitud"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColor="@color/words" />
+
+            </TableRow>
+
+            <TableRow
+                android:id="@+id/mainLayoutOpciones3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!-- Energía -->
+                <Button
+                    android:id="@+id/mainEnergia"
+                    android:layout_height="wrap_content"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_below="@+id/mainLongitud"
+                    android:layout_column="0"
+                    android:padding="10dp"
+                    android:drawableTop="@drawable/energy"
+                    android:background="@drawable/buttonborder"
+                    android:clickable="true"
+                    android:gravity="center_horizontal|center_vertical"
+                    android:onClick="notification"
+                    android:text="@string/tituloEnergia"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColor="@color/words" />
+
+                <!-- Temperatura -->
+                <TextView
+                    android:id="@+id/mainTemperatura"
+                    android:layout_height="wrap_content"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_below="@+id/mainEnergia"
+                    android:layout_column="1"
+                    android:padding="10dp"
+                    android:drawableTop="@drawable/temperature"
+                    android:background="@drawable/buttonborder"
+                    android:clickable="true"
+                    android:gravity="center_horizontal|center_vertical"
+                    android:onClick="notification"
+                    android:text="@string/tituloTemperatura"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColor="@color/words" />
+
+            </TableRow>
+
+            <TableRow
+                android:id="@+id/mainLayoutOpciones4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!-- Fuerza -->
+                <TextView
+                    android:id="@+id/mainFuerza"
+                    android:layout_height="wrap_content"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_below="@+id/mainTemperatura"
+                    android:layout_column="0"
+                    android:padding="10dp"
+                    android:drawableTop="@drawable/force"
+                    android:background="@drawable/buttonborder"
+                    android:clickable="true"
+                    android:gravity="center_horizontal|center_vertical"
+                    android:onClick="notification"
+                    android:text="@string/tituloFuerza"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColor="@color/words" />
+
+                <!-- Area -->
+                <TextView
+                    android:id="@+id/mainArea"
+                    android:layout_height="wrap_content"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_below="@+id/mainFuerza"
+                    android:layout_column="1"
+                    android:padding="10dp"
+                    android:drawableTop="@drawable/area"
+                    android:background="@drawable/buttonborder"
+                    android:clickable="true"
+                    android:gravity="center_horizontal|center_vertical"
+                    android:onClick="notification"
+                    android:text="@string/tituloArea"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColor="@color/words" />
+
+            </TableRow>
+
+            <TableRow
+                android:id="@+id/mainLayoutOpciones5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!-- Angulo -->
+                <TextView
+                    android:id="@+id/mainAngle"
+                    android:layout_height="wrap_content"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_below="@+id/mainArea"
+                    android:layout_column="0"
+                    android:padding="10dp"
+                    android:drawableTop="@drawable/angles"
+                    android:background="@drawable/buttonborder"
+                    android:clickable="true"
+                    android:gravity="center_horizontal|center_vertical"
+                    android:onClick="notification"
+                    android:text="@string/tituloAngle"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColor="@color/words" />
+
+                <!-- Frecuencia -->
+                <TextView
+                    android:id="@+id/mainFrequency"
+                    android:layout_height="wrap_content"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_below="@+id/mainAngle"
+                    android:layout_column="1"
+                    android:padding="10dp"
+                    android:drawableTop="@drawable/frequency"
+                    android:background="@drawable/buttonborder"
+                    android:clickable="true"
+                    android:gravity="center_horizontal|center_vertical"
+                    android:onClick="notification"
+                    android:text="@string/tituloFrequency"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColor="@color/words" />
+
+            </TableRow>
+
+            <TableRow
+                android:id="@+id/mainLayoutOpciones6"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!-- Masa -->
+                <TextView
+                    android:id="@+id/mainMass"
+                    android:layout_height="wrap_content"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_below="@+id/mainFrequency"
+                    android:layout_column="0"
+                    android:padding="10dp"
+                    android:drawableTop="@drawable/mass"
+                    android:background="@drawable/buttonborder"
+                    android:clickable="true"
+                    android:gravity="center_horizontal|center_vertical"
+                    android:onClick="notification"
+                    android:text="@string/tituloMass"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColor="@color/words" />
+
+                <!-- Presion -->
+                <TextView
+                    android:id="@+id/mainPressure"
+                    android:layout_height="wrap_content"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_below="@+id/mainMass"
+                    android:layout_column="1"
+                    android:padding="10dp"
+                    android:drawableTop="@drawable/pressure"
+                    android:background="@drawable/buttonborder"
+                    android:clickable="true"
+                    android:gravity="center_horizontal|center_vertical"
+                    android:onClick="notification"
+                    android:text="@string/tituloPressure"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColor="@color/words" />
+
+            </TableRow>
+
+            <TableRow
+                android:id="@+id/mainLayoutOpciones7"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!-- Volumen -->
+                <TextView
+                    android:id="@+id/mainWeight"
+                    android:layout_height="wrap_content"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.5"
+                    android:layout_below="@+id/mainPressure"
+                    android:layout_column="0"
+                    android:padding="10dp"
+                    android:drawableTop="@drawable/volume"
+                    android:background="@drawable/buttonborder"
+                    android:clickable="true"
+                    android:gravity="center_horizontal|center_vertical"
+                    android:onClick="notification"
+                    android:text="@string/tituloWeight"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColor="@color/words" />
+
+            </TableRow>
+
+        </TableLayout>
+
+    </ScrollView>
+
+    <RelativeLayout
+        android:id="@+id/mainAdwords"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:gravity="center"
+        android:paddingBottom="1.0dip"
+        android:paddingTop="0.2dip">
+
+        <com.google.android.gms.ads.AdView
+            android:id="@+id/adView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            ads:adSize="BANNER"
+            ads:adUnitId="@string/admobValue" />
+    </RelativeLayout>
+</RelativeLayout><!-- From: file:/C:/Users/victo_000/StudioProjects/ConversorUnidades/app/src/main/res/layout-xxhdpi/main.xml -->
